@@ -1,0 +1,1769 @@
+[00:00:00]: 
+System Memory:
+	Memory Load: 56%
+	Available Physical Memory: 7051m/16044m
+	Available Page File: 4518m/17080m
+	Available Virtual Memory: 134213477m/134217727m
+	Available Extended Virtual Memory: 0m
+[00:00:00]: 
+Process Memory:
+	Peak Working Set Size: 33m
+	Working Set Size: 33m
+	Quota Peak Page Pool Usage: 226k
+	Quota Page Pool Usage: 223k
+	Quota Peak Non Paged Pool Usage:17k
+	Quota Non Paged Pool Usage: 15k
+	Page File Usage: 5m
+	Peak Page File Usage: 5m
+[00:00:00]: PersistRootStorage is now APP:Klei//DoNotStarveTogether/1819165697/Cluster_1/Master/ 
+[00:00:00]: Starting Up
+[00:00:00]: Version: 739495
+[00:00:00]: Current time: Wed Jul 01 19:24:12 2026
+
+[00:00:00]: Don't Starve Together: 739495 WIN32
+[00:00:00]: Build Date: 4188
+[00:00:00]: Mode: 64-bit
+[00:00:00]: Parsing command line
+[00:00:00]: Command Line Arguments: -monitor_parent_process 7688 -persistent_storage_root APP:Klei/ -conf_dir DoNotStarveTogether -cluster Cluster_1 -ownernetid 76561199779431425 -ownerdir 1819165697 -clouddir 1819165697 -backup_log_count 25 -backup_log_period 0 -shard Master -secondary_log_prefix master -sigprefix DST_Master -token ************************************************************************************ 
+[00:00:00]: Initializing distribution platform
+[00:00:00]: Initializing Minidump handler
+[00:00:00]: ....Done
+[00:00:00]: ....Done
+[00:00:00]: Fixing DPI
+[00:00:00]: ...Done
+[00:00:00]: THREAD - started 'GAClient' (460)
+[00:00:00]: CurlRequestManager::ClientThread::Main()
+[00:00:00]: ProfileIndex:0.77
+[00:00:00]: Mounting file system databundles/klump.zip successful.
+[00:00:00]: Mounting file system databundles/shaders.zip successful.
+[00:00:00]: Mounting file system databundles/fonts.zip successful.
+[00:00:00]: Mounting file system databundles/anim_dynamic.zip successful.
+[00:00:00]: Mounting file system databundles/bigportraits.zip successful.
+[00:00:00]: Mounting file system databundles/images.zip successful.
+[00:00:00]: Mounting file system databundles/scripts.zip successful.
+[00:00:00]: [Steam] SteamGameServer_Init(10999, 27016)
+[00:00:01]: [Steam] SteamGameServer_Init success
+[00:00:01]: [Connect] PendingConnection::Reset(true)
+[00:00:01]: Platform: 1
+[00:00:01]: Network tick rate: U=15(2), D=0
+[00:00:01]: Network tick rate: U=15(2), D=0
+[00:00:01]: Authorized application C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\bin64\dontstarve_dedicated_server_nullrenderer_x64.exe is enabled in the firewall.
+[00:00:01]: WindowsFirewall - Application already authorized
+[00:00:01]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1819165697/client_save/blocklist.txt (Failure)
+[00:00:01]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1819165697/client_save/adminlist.txt (Failure)
+[00:00:01]: THREAD - started 'StreamInput' (16396)
+[00:00:01]: OnLoadUserIdList: APP:Klei//DoNotStarveTogether/1819165697/client_save/whitelist.txt (Failure)
+[00:00:01]: Offline user ID: OU_76561199779431425
+[00:00:01]: HardwareStats:
+  OS                        
+    name                      Microsoft Windows 11 Home Single Language
+    version                   10.0.26200
+    platformSpecific          SP 0.0
+    architecture              64-bit
+  CPU                       
+    clockSpeed                2400
+    name                      13th Gen Intel(R) Core(TM) i7-13620H
+    manufacturer              GenuineIntel
+    numCores                  10
+    features                  SSE,SSE2,SSE3,SSSE3,SSE41,SSE42,AVX
+  RAM                       
+    megsOfRam                 16384
+  GPU                       
+    megsOfRam                 2047
+    videoModeDescription      1920 x 1200 x 4294967296 colors
+    name                      Intel(R) UHD Graphics
+    driverVersion             32.0.101.7076
+    driverDate                20251229000000.000000-000
+    refreshRate               60
+
+[00:00:01]: cGame::InitializeOnMainThread
+[00:00:01]: Renderer initialize: Okay
+[00:00:01]: AnimManager initialize: Okay
+[00:00:01]: Buffers initialize: Okay
+[00:00:01]: cDontStarveGame::DoGameSpecificInitialize()
+[00:00:01]: GameSpecific initialize: Okay
+[00:00:01]: cGame::StartPlaying
+[00:00:01]: AppVersion::GetArchitecture() x64
+[00:00:01]: LOADING LUA
+[00:00:01]: DoLuaFile scripts/main.lua
+[00:00:01]: DoLuaFile loading buffer scripts/main.lua
+[00:00:01]:   taskgrouplist:	default	Together	
+[00:00:01]:   taskgrouplist:	classic	Classic	
+[00:00:01]:   taskgrouplist:	cave_default	Underground	
+[00:00:01]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:00:01]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:00:01]: Running main.lua
+	
+[00:00:01]: Could not load modindex	
+[00:00:01]: ModIndex: Beginning normal load sequence for dedicated server.
+	
+[00:00:01]: SUCCESS: Loaded modoverrides.lua	
+[00:00:01]: Registering Mods:
+[00:00:01]: No mods registered
+[00:00:01]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:02]: LOADING LUA SUCCESS
+[00:00:02]: PlayerDeaths could not load morgue	
+[00:00:02]: PlayerHistory could not load player_history	
+[00:00:02]: ServerPreferences could not load server_preferences	
+[00:00:02]: ConsoleScreenSettings could not load consolescreen	
+[00:00:02]: bloom_enabled	true	
+[00:00:02]: OnFilesLoaded()	
+[00:00:02]: OnUpdatePurchaseStateComplete	
+[00:00:02]: Klump load on boot started.	
+[00:00:02]: Klump files loaded: 	0	
+[00:00:04]: 	Load FE	
+[00:00:05]: 	Load FE: done	
+[00:00:05]: THREAD - started 'FilesExistAsyncThread' (6656)
+[00:00:05]: FilesExistAsyncThread started (0 files)...
+[00:00:05]: ... FilesExistAsyncThread complete
+[00:00:05]: Check for write access: TRUE
+[00:00:05]: Check for read access: TRUE
+[00:00:05]: Available disk space for save files: 259515 MB
+[00:00:05]: ModIndex: Load sequence finished successfully.	
+[00:00:05]: Reset() returning
+[00:00:05]: [IPC] Signal 'DST_Master_Kill' opened  #00000000000009D8
+[00:00:05]: [IPC] Registering handler for signal #00000000000009D8
+[00:00:05]: [IPC] Handle #00000000000009D8 added to the Eventhandles
+[00:00:05]: [IPC] Signal 'DST_Master_ShutdownNoSave' opened  #0000000000000A0C
+[00:00:05]: [IPC] Registering handler for signal #0000000000000A0C
+[00:00:05]: [IPC] Handle #0000000000000A0C added to the Eventhandles
+[00:00:05]: [IPC] Signal 'DST_Master_Starting' opened  #00000000000009E4
+[00:00:05]: [IPC] Sending signal... #00000000000009E4
+[00:00:09]: [200] Account Communication Success (6)
+[00:00:09]: Cached userid (null) saved to APP:Klei//DoNotStarveTogether/1819165697/Cluster_1/Master/save/cached_userid
+[00:00:09]: Received (KU_PiNgXCzN) from TokenPurpose
+[00:00:09]: Starting Dedicated Server Game	
+[00:00:09]: Network tick rate: U=15(2), D=0
+[00:00:09]: About to start a server with the following settings:
+[00:00:09]:   Dedicated: true
+[00:00:09]:   Online: true
+[00:00:09]:   Passworded: false
+[00:00:09]:   ServerPort: 10999
+[00:00:09]:   SteamAuthPort: 8766
+[00:00:09]:   SteamMasterServerPort: 27016
+[00:00:09]:   ClanID: false
+[00:00:09]:   ClanOnly: false
+[00:00:09]:   ClanAdmin: false
+[00:00:09]:   LanOnly: false
+[00:00:09]:   FriendsOnly: false
+[00:00:09]:   EnableAutosaver: true
+[00:00:09]:   EncodeUserPath: true
+[00:00:09]:   PVP: false
+[00:00:09]:   MaxPlayers: 6
+[00:00:09]:   GameMode: survival
+[00:00:09]:   OverridenDNS: 
+[00:00:09]:   PauseWhenEmpty: true
+[00:00:09]:   IdleTimeout: 1800s
+[00:00:09]:   VoteEnabled: false
+[00:00:09]:   InternetBroadcasting: true
+[00:00:09]: [Warning] Could not confirm port 10999 is open in the firewall. 
+[00:00:09]: Online Server Started on port: 10999
+[00:00:09]: [ClientObject] Added (pre-auth) on server: guid=3745588769897224981
+[00:00:09]: [ClientObject] Initialized (self/server object, locally trusted) on server: guid=3745588769897224981 userid=KU_PiNgXCzN netid= admin=1
+[00:00:09]: SUCCESS: Loaded modoverrides.lua	
+[00:00:09]: Found a level data override file with these contents:	
+[00:00:09]: 	K: 	desc	 V: 	A never-ending Don't Starve sandbox.
+Resurrection is always available via the Florid Postern.	
+[00:00:09]: 	K: 	hideminimap	 V: 	false	
+[00:00:09]: 	K: 	id	 V: 	ENDLESS	
+[00:00:09]: 	K: 	location	 V: 	forest	
+[00:00:09]: 	K: 	max_playlist_position	 V: 	999	
+[00:00:09]: 	K: 	min_playlist_position	 V: 	0	
+[00:00:09]: 	K: 	name	 V: 	Endless	
+[00:00:09]: 	K: 	numrandom_set_pieces	 V: 	4	
+[00:00:09]: 	K: 	override_level_string	 V: 	false	
+[00:00:09]: 	K: 	overrides	 V: 	table: 000000001C54F6F0	
+[00:00:09]: 		K: 	alternatehunt	 V: 	default	
+[00:00:09]: 		K: 	angrybees	 V: 	default	
+[00:00:09]: 		K: 	antliontribute	 V: 	default	
+[00:00:09]: 		K: 	autumn	 V: 	default	
+[00:00:09]: 		K: 	balatro	 V: 	default	
+[00:00:09]: 		K: 	bananabush_portalrate	 V: 	default	
+[00:00:09]: 		K: 	basicresource_regrowth	 V: 	always	
+[00:00:09]: 		K: 	bats_setting	 V: 	default	
+[00:00:09]: 		K: 	bearger	 V: 	default	
+[00:00:09]: 		K: 	beefalo	 V: 	default	
+[00:00:09]: 		K: 	beefaloheat	 V: 	default	
+[00:00:09]: 		K: 	beequeen	 V: 	default	
+[00:00:09]: 		K: 	bees	 V: 	default	
+[00:00:09]: 		K: 	bees_setting	 V: 	default	
+[00:00:09]: 		K: 	berrybush	 V: 	default	
+[00:00:09]: 		K: 	birds	 V: 	default	
+[00:00:09]: 		K: 	boons	 V: 	default	
+[00:00:09]: 		K: 	branching	 V: 	default	
+[00:00:09]: 		K: 	brightmarecreatures	 V: 	default	
+[00:00:09]: 		K: 	bunnymen_setting	 V: 	default	
+[00:00:09]: 		K: 	butterfly	 V: 	default	
+[00:00:09]: 		K: 	buzzard	 V: 	default	
+[00:00:09]: 		K: 	cactus	 V: 	default	
+[00:00:09]: 		K: 	cactus_regrowth	 V: 	default	
+[00:00:09]: 		K: 	carrot	 V: 	default	
+[00:00:09]: 		K: 	carrots_regrowth	 V: 	default	
+[00:00:09]: 		K: 	catcoon	 V: 	default	
+[00:00:09]: 		K: 	catcoons	 V: 	default	
+[00:00:09]: 		K: 	chess	 V: 	default	
+[00:00:09]: 		K: 	cookiecutters	 V: 	default	
+[00:00:09]: 		K: 	crabking	 V: 	default	
+[00:00:09]: 		K: 	crow_carnival	 V: 	default	
+[00:00:09]: 		K: 	darkness	 V: 	default	
+[00:00:09]: 		K: 	day	 V: 	default	
+[00:00:09]: 		K: 	daywalker2	 V: 	default	
+[00:00:09]: 		K: 	deciduousmonster	 V: 	default	
+[00:00:09]: 		K: 	deciduoustree_regrowth	 V: 	default	
+[00:00:09]: 		K: 	deerclops	 V: 	default	
+[00:00:09]: 		K: 	dragonfly	 V: 	default	
+[00:00:09]: 		K: 	dropeverythingondespawn	 V: 	default	
+[00:00:09]: 		K: 	evergreen_regrowth	 V: 	default	
+[00:00:09]: 		K: 	extrastartingitems	 V: 	default	
+[00:00:09]: 		K: 	eyeofterror	 V: 	default	
+[00:00:09]: 		K: 	fishschools	 V: 	default	
+[00:00:09]: 		K: 	flint	 V: 	default	
+[00:00:09]: 		K: 	flowers	 V: 	default	
+[00:00:09]: 		K: 	flowers_regrowth	 V: 	default	
+[00:00:09]: 		K: 	frograin	 V: 	default	
+[00:00:09]: 		K: 	frogs	 V: 	default	
+[00:00:09]: 		K: 	fruitfly	 V: 	default	
+[00:00:09]: 		K: 	ghostenabled	 V: 	always	
+[00:00:09]: 		K: 	ghostsanitydrain	 V: 	none	
+[00:00:09]: 		K: 	gnarwail	 V: 	default	
+[00:00:09]: 		K: 	goosemoose	 V: 	default	
+[00:00:09]: 		K: 	grass	 V: 	default	
+[00:00:09]: 		K: 	grassgekkos	 V: 	default	
+[00:00:09]: 		K: 	hallowed_nights	 V: 	default	
+[00:00:09]: 		K: 	has_ocean	 V: 	true	
+[00:00:09]: 		K: 	healthpenalty	 V: 	always	
+[00:00:09]: 		K: 	hound_mounds	 V: 	default	
+[00:00:09]: 		K: 	houndmound	 V: 	default	
+[00:00:09]: 		K: 	hounds	 V: 	default	
+[00:00:09]: 		K: 	hunger	 V: 	default	
+[00:00:09]: 		K: 	hunt	 V: 	default	
+[00:00:09]: 		K: 	junkyard	 V: 	default	
+[00:00:09]: 		K: 	keep_disconnected_tiles	 V: 	true	
+[00:00:09]: 		K: 	klaus	 V: 	default	
+[00:00:09]: 		K: 	krampus	 V: 	default	
+[00:00:09]: 		K: 	layout_mode	 V: 	LinkNodesByKeys	
+[00:00:09]: 		K: 	lessdamagetaken	 V: 	none	
+[00:00:09]: 		K: 	liefs	 V: 	default	
+[00:00:09]: 		K: 	lightcrab_portalrate	 V: 	default	
+[00:00:09]: 		K: 	lightning	 V: 	default	
+[00:00:09]: 		K: 	lightninggoat	 V: 	default	
+[00:00:09]: 		K: 	loop	 V: 	default	
+[00:00:09]: 		K: 	lunarhail_frequency	 V: 	default	
+[00:00:09]: 		K: 	lureplants	 V: 	default	
+[00:00:09]: 		K: 	malbatross	 V: 	default	
+[00:00:09]: 		K: 	marshbush	 V: 	default	
+[00:00:09]: 		K: 	merm	 V: 	default	
+[00:00:09]: 		K: 	merms	 V: 	default	
+[00:00:09]: 		K: 	meteorshowers	 V: 	default	
+[00:00:09]: 		K: 	meteorspawner	 V: 	default	
+[00:00:09]: 		K: 	moles	 V: 	default	
+[00:00:09]: 		K: 	moles_setting	 V: 	default	
+[00:00:09]: 		K: 	monkeytail_portalrate	 V: 	default	
+[00:00:09]: 		K: 	moon_berrybush	 V: 	default	
+[00:00:09]: 		K: 	moon_bullkelp	 V: 	default	
+[00:00:09]: 		K: 	moon_carrot	 V: 	default	
+[00:00:09]: 		K: 	moon_fissure	 V: 	default	
+[00:00:09]: 		K: 	moon_fruitdragon	 V: 	default	
+[00:00:09]: 		K: 	moon_hotspring	 V: 	default	
+[00:00:09]: 		K: 	moon_rock	 V: 	default	
+[00:00:09]: 		K: 	moon_sapling	 V: 	default	
+[00:00:09]: 		K: 	moon_spider	 V: 	default	
+[00:00:09]: 		K: 	moon_spiders	 V: 	default	
+[00:00:09]: 		K: 	moon_starfish	 V: 	default	
+[00:00:09]: 		K: 	moon_tree	 V: 	default	
+[00:00:09]: 		K: 	moon_tree_regrowth	 V: 	default	
+[00:00:09]: 		K: 	mosquitos	 V: 	default	
+[00:00:09]: 		K: 	mushroom	 V: 	default	
+[00:00:09]: 		K: 	mutated_bearger	 V: 	default	
+[00:00:09]: 		K: 	mutated_bird_gestalt	 V: 	default	
+[00:00:09]: 		K: 	mutated_birds	 V: 	default	
+[00:00:09]: 		K: 	mutated_buzzard_gestalt	 V: 	default	
+[00:00:09]: 		K: 	mutated_deerclops	 V: 	default	
+[00:00:09]: 		K: 	mutated_hounds	 V: 	default	
+[00:00:09]: 		K: 	mutated_merm	 V: 	default	
+[00:00:09]: 		K: 	mutated_spiderqueen	 V: 	default	
+[00:00:09]: 		K: 	mutated_warg	 V: 	default	
+[00:00:09]: 		K: 	no_joining_islands	 V: 	true	
+[00:00:09]: 		K: 	no_wormholes_to_disconnected_tiles	 V: 	true	
+[00:00:09]: 		K: 	ocean_bullkelp	 V: 	default	
+[00:00:09]: 		K: 	ocean_otterdens	 V: 	default	
+[00:00:09]: 		K: 	ocean_seastack	 V: 	ocean_default	
+[00:00:09]: 		K: 	ocean_shoal	 V: 	default	
+[00:00:09]: 		K: 	ocean_waterplant	 V: 	ocean_default	
+[00:00:09]: 		K: 	ocean_wobsterden	 V: 	default	
+[00:00:09]: 		K: 	otters_setting	 V: 	default	
+[00:00:09]: 		K: 	palmcone_seed_portalrate	 V: 	default	
+[00:00:09]: 		K: 	palmconetree	 V: 	default	
+[00:00:09]: 		K: 	palmconetree_regrowth	 V: 	default	
+[00:00:09]: 		K: 	penguins	 V: 	default	
+[00:00:09]: 		K: 	penguins_moon	 V: 	default	
+[00:00:09]: 		K: 	perd	 V: 	default	
+[00:00:09]: 		K: 	petrification	 V: 	default	
+[00:00:09]: 		K: 	pigs	 V: 	default	
+[00:00:09]: 		K: 	pigs_setting	 V: 	default	
+[00:00:09]: 		K: 	pirateraids	 V: 	default	
+[00:00:09]: 		K: 	ponds	 V: 	default	
+[00:00:09]: 		K: 	portal_spawnrate	 V: 	default	
+[00:00:09]: 		K: 	portalresurection	 V: 	always	
+[00:00:09]: 		K: 	powder_monkey_portalrate	 V: 	default	
+[00:00:09]: 		K: 	prefabswaps_start	 V: 	default	
+[00:00:09]: 		K: 	rabbits	 V: 	default	
+[00:00:09]: 		K: 	rabbits_setting	 V: 	default	
+[00:00:09]: 		K: 	reeds	 V: 	default	
+[00:00:09]: 		K: 	reeds_regrowth	 V: 	default	
+[00:00:09]: 		K: 	regrowth	 V: 	default	
+[00:00:09]: 		K: 	resettime	 V: 	none	
+[00:00:09]: 		K: 	rifts_enabled	 V: 	default	
+[00:00:09]: 		K: 	rifts_frequency	 V: 	default	
+[00:00:09]: 		K: 	roads	 V: 	default	
+[00:00:09]: 		K: 	rock	 V: 	default	
+[00:00:09]: 		K: 	rock_ice	 V: 	default	
+[00:00:09]: 		K: 	saltstack_regrowth	 V: 	default	
+[00:00:09]: 		K: 	sapling	 V: 	default	
+[00:00:09]: 		K: 	season_start	 V: 	default	
+[00:00:09]: 		K: 	seasonalstartingitems	 V: 	default	
+[00:00:09]: 		K: 	shadowcreatures	 V: 	default	
+[00:00:09]: 		K: 	sharkboi	 V: 	default	
+[00:00:09]: 		K: 	sharks	 V: 	default	
+[00:00:09]: 		K: 	spawnmode	 V: 	fixed	
+[00:00:09]: 		K: 	spawnprotection	 V: 	default	
+[00:00:09]: 		K: 	specialevent	 V: 	default	
+[00:00:09]: 		K: 	spider_warriors	 V: 	default	
+[00:00:09]: 		K: 	spiderqueen	 V: 	default	
+[00:00:09]: 		K: 	spiders	 V: 	default	
+[00:00:09]: 		K: 	spiders_setting	 V: 	default	
+[00:00:09]: 		K: 	spring	 V: 	default	
+[00:00:09]: 		K: 	squid	 V: 	default	
+[00:00:09]: 		K: 	stageplays	 V: 	default	
+[00:00:09]: 		K: 	start_location	 V: 	default	
+[00:00:09]: 		K: 	summer	 V: 	default	
+[00:00:09]: 		K: 	summerhounds	 V: 	default	
+[00:00:09]: 		K: 	tallbirds	 V: 	default	
+[00:00:09]: 		K: 	task_set	 V: 	default	
+[00:00:09]: 		K: 	temperaturedamage	 V: 	default	
+[00:00:09]: 		K: 	tentacles	 V: 	default	
+[00:00:09]: 		K: 	terrariumchest	 V: 	default	
+[00:00:09]: 		K: 	touchstone	 V: 	default	
+[00:00:09]: 		K: 	trees	 V: 	default	
+[00:00:09]: 		K: 	tumbleweed	 V: 	default	
+[00:00:09]: 		K: 	twiggytrees_regrowth	 V: 	default	
+[00:00:09]: 		K: 	walrus	 V: 	default	
+[00:00:09]: 		K: 	walrus_setting	 V: 	default	
+[00:00:09]: 		K: 	wanderingtrader_enabled	 V: 	always	
+[00:00:09]: 		K: 	wasps	 V: 	default	
+[00:00:09]: 		K: 	weather	 V: 	default	
+[00:00:09]: 		K: 	wildfires	 V: 	default	
+[00:00:09]: 		K: 	winter	 V: 	default	
+[00:00:09]: 		K: 	winterhounds	 V: 	default	
+[00:00:09]: 		K: 	winters_feast	 V: 	default	
+[00:00:09]: 		K: 	wobsters	 V: 	default	
+[00:00:09]: 		K: 	world_size	 V: 	default	
+[00:00:09]: 		K: 	wormhole_prefab	 V: 	wormhole	
+[00:00:09]: 		K: 	year_of_the_beefalo	 V: 	default	
+[00:00:09]: 		K: 	year_of_the_bunnyman	 V: 	default	
+[00:00:09]: 		K: 	year_of_the_carrat	 V: 	default	
+[00:00:09]: 		K: 	year_of_the_catcoon	 V: 	default	
+[00:00:09]: 		K: 	year_of_the_dragonfly	 V: 	default	
+[00:00:09]: 		K: 	year_of_the_gobbler	 V: 	default	
+[00:00:09]: 		K: 	year_of_the_knight	 V: 	default	
+[00:00:09]: 		K: 	year_of_the_pig	 V: 	default	
+[00:00:09]: 		K: 	year_of_the_snake	 V: 	default	
+[00:00:09]: 		K: 	year_of_the_varg	 V: 	default	
+[00:00:09]: 	K: 	playstyle	 V: 	endless	
+[00:00:09]: 	K: 	random_set_pieces	 V: 	table: 000000001C54FBF0	
+[00:00:09]: 		K: 	1	 V: 	Sculptures_2	
+[00:00:09]: 		K: 	2	 V: 	Sculptures_3	
+[00:00:09]: 		K: 	3	 V: 	Sculptures_4	
+[00:00:09]: 		K: 	4	 V: 	Sculptures_5	
+[00:00:09]: 		K: 	5	 V: 	Chessy_1	
+[00:00:09]: 		K: 	6	 V: 	Chessy_2	
+[00:00:09]: 		K: 	7	 V: 	Chessy_3	
+[00:00:09]: 		K: 	8	 V: 	Chessy_4	
+[00:00:09]: 		K: 	9	 V: 	Chessy_5	
+[00:00:09]: 		K: 	10	 V: 	Chessy_6	
+[00:00:09]: 		K: 	11	 V: 	Maxwell1	
+[00:00:09]: 		K: 	12	 V: 	Maxwell2	
+[00:00:09]: 		K: 	13	 V: 	Maxwell3	
+[00:00:09]: 		K: 	14	 V: 	Maxwell4	
+[00:00:09]: 		K: 	15	 V: 	Maxwell6	
+[00:00:09]: 		K: 	16	 V: 	Maxwell7	
+[00:00:09]: 		K: 	17	 V: 	Warzone_1	
+[00:00:09]: 		K: 	18	 V: 	Warzone_2	
+[00:00:09]: 		K: 	19	 V: 	Warzone_3	
+[00:00:09]: 	K: 	required_prefabs	 V: 	table: 000000001C54EF70	
+[00:00:09]: 		K: 	1	 V: 	multiplayer_portal	
+[00:00:09]: 	K: 	required_setpieces	 V: 	table: 000000001C54ECF0	
+[00:00:09]: 		K: 	1	 V: 	Sculptures_1	
+[00:00:09]: 		K: 	2	 V: 	Maxwell5	
+[00:00:09]: 	K: 	settings_desc	 V: 	A never-ending Don't Starve sandbox.
+Resurrection is always available via the Florid Postern.	
+[00:00:09]: 	K: 	settings_id	 V: 	ENDLESS	
+[00:00:09]: 	K: 	settings_name	 V: 	Endless	
+[00:00:09]: 	K: 	substitutes	 V: 	table: 000000001C54F8D0	
+[00:00:09]: 	K: 	version	 V: 	4	
+[00:00:09]: 	K: 	worldgen_desc	 V: 	A never-ending Don't Starve sandbox.
+Resurrection is always available via the Florid Postern.	
+[00:00:09]: 	K: 	worldgen_id	 V: 	ENDLESS	
+[00:00:09]: 	K: 	worldgen_name	 V: 	Endless	
+[00:00:09]: Loaded and applied level data override from ../leveldataoverride.lua	
+[00:00:09]: Overwriting savedata with level data file.	
+[00:00:09]: Not applying world gen overrides.	
+[00:00:09]: Collecting garbage...
+[00:00:09]: lua_gc took 0.07 seconds
+[00:00:09]: ~ShardLuaProxy()
+[00:00:09]: ~cEventLeaderboardProxy()
+[00:00:09]: ~ItemServerLuaProxy()
+[00:00:09]: ~InventoryLuaProxy()
+[00:00:09]: ~NetworkLuaProxy()
+[00:00:09]: ~SimLuaProxy()
+[00:00:09]: lua_close took 0.07 seconds
+[00:00:09]: ReleaseAll
+[00:00:09]: ReleaseAll Finished
+[00:00:09]: cGame::StartPlaying
+[00:00:09]: AppVersion::GetArchitecture() x64
+[00:00:09]: LOADING LUA
+[00:00:09]: DoLuaFile scripts/main.lua
+[00:00:09]: DoLuaFile loading buffer scripts/main.lua
+[00:00:09]:   taskgrouplist:	default	Together	
+[00:00:09]:   taskgrouplist:	classic	Classic	
+[00:00:09]:   taskgrouplist:	cave_default	Underground	
+[00:00:09]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:00:09]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:00:09]: Running main.lua
+	
+[00:00:09]: loaded modindex	
+[00:00:09]: ModIndex: Beginning normal load sequence for dedicated server.
+	
+[00:00:09]: SUCCESS: Loaded modoverrides.lua	
+[00:00:09]: Registering Mods:
+[00:00:09]: No mods registered
+[00:00:10]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:10]: LOADING LUA SUCCESS
+[00:00:10]: PlayerDeaths could not load morgue	
+[00:00:10]: PlayerHistory could not load player_history	
+[00:00:10]: ServerPreferences could not load server_preferences	
+[00:00:10]: ConsoleScreenSettings could not load consolescreen	
+[00:00:10]: bloom_enabled	true	
+[00:00:10]: OnFilesLoaded()	
+[00:00:10]: OnUpdatePurchaseStateComplete	
+[00:00:10]: SUCCESS: Loaded modoverrides.lua	
+[00:00:10]: Found a level data override file with these contents:	
+[00:00:10]: 	K: 	desc	 V: 	A never-ending Don't Starve sandbox.
+Resurrection is always available via the Florid Postern.	
+[00:00:10]: 	K: 	hideminimap	 V: 	false	
+[00:00:10]: 	K: 	id	 V: 	ENDLESS	
+[00:00:10]: 	K: 	location	 V: 	forest	
+[00:00:10]: 	K: 	max_playlist_position	 V: 	999	
+[00:00:10]: 	K: 	min_playlist_position	 V: 	0	
+[00:00:10]: 	K: 	name	 V: 	Endless	
+[00:00:10]: 	K: 	numrandom_set_pieces	 V: 	4	
+[00:00:10]: 	K: 	override_level_string	 V: 	false	
+[00:00:10]: 	K: 	overrides	 V: 	table: 000000000E7A9260	
+[00:00:10]: 		K: 	alternatehunt	 V: 	default	
+[00:00:10]: 		K: 	angrybees	 V: 	default	
+[00:00:10]: 		K: 	antliontribute	 V: 	default	
+[00:00:10]: 		K: 	autumn	 V: 	default	
+[00:00:10]: 		K: 	balatro	 V: 	default	
+[00:00:10]: 		K: 	bananabush_portalrate	 V: 	default	
+[00:00:10]: 		K: 	basicresource_regrowth	 V: 	always	
+[00:00:10]: 		K: 	bats_setting	 V: 	default	
+[00:00:10]: 		K: 	bearger	 V: 	default	
+[00:00:10]: 		K: 	beefalo	 V: 	default	
+[00:00:10]: 		K: 	beefaloheat	 V: 	default	
+[00:00:10]: 		K: 	beequeen	 V: 	default	
+[00:00:10]: 		K: 	bees	 V: 	default	
+[00:00:10]: 		K: 	bees_setting	 V: 	default	
+[00:00:10]: 		K: 	berrybush	 V: 	default	
+[00:00:10]: 		K: 	birds	 V: 	default	
+[00:00:10]: 		K: 	boons	 V: 	default	
+[00:00:10]: 		K: 	branching	 V: 	default	
+[00:00:10]: 		K: 	brightmarecreatures	 V: 	default	
+[00:00:10]: 		K: 	bunnymen_setting	 V: 	default	
+[00:00:10]: 		K: 	butterfly	 V: 	default	
+[00:00:10]: 		K: 	buzzard	 V: 	default	
+[00:00:10]: 		K: 	cactus	 V: 	default	
+[00:00:10]: 		K: 	cactus_regrowth	 V: 	default	
+[00:00:10]: 		K: 	carrot	 V: 	default	
+[00:00:10]: 		K: 	carrots_regrowth	 V: 	default	
+[00:00:10]: 		K: 	catcoon	 V: 	default	
+[00:00:10]: 		K: 	catcoons	 V: 	default	
+[00:00:10]: 		K: 	chess	 V: 	default	
+[00:00:10]: 		K: 	cookiecutters	 V: 	default	
+[00:00:10]: 		K: 	crabking	 V: 	default	
+[00:00:10]: 		K: 	crow_carnival	 V: 	default	
+[00:00:10]: 		K: 	darkness	 V: 	default	
+[00:00:10]: 		K: 	day	 V: 	default	
+[00:00:10]: 		K: 	daywalker2	 V: 	default	
+[00:00:10]: 		K: 	deciduousmonster	 V: 	default	
+[00:00:10]: 		K: 	deciduoustree_regrowth	 V: 	default	
+[00:00:10]: 		K: 	deerclops	 V: 	default	
+[00:00:10]: 		K: 	dragonfly	 V: 	default	
+[00:00:10]: 		K: 	dropeverythingondespawn	 V: 	default	
+[00:00:10]: 		K: 	evergreen_regrowth	 V: 	default	
+[00:00:10]: 		K: 	extrastartingitems	 V: 	default	
+[00:00:10]: 		K: 	eyeofterror	 V: 	default	
+[00:00:10]: 		K: 	fishschools	 V: 	default	
+[00:00:10]: 		K: 	flint	 V: 	default	
+[00:00:10]: 		K: 	flowers	 V: 	default	
+[00:00:10]: 		K: 	flowers_regrowth	 V: 	default	
+[00:00:10]: 		K: 	frograin	 V: 	default	
+[00:00:10]: 		K: 	frogs	 V: 	default	
+[00:00:10]: 		K: 	fruitfly	 V: 	default	
+[00:00:10]: 		K: 	ghostenabled	 V: 	always	
+[00:00:10]: 		K: 	ghostsanitydrain	 V: 	none	
+[00:00:10]: 		K: 	gnarwail	 V: 	default	
+[00:00:10]: 		K: 	goosemoose	 V: 	default	
+[00:00:10]: 		K: 	grass	 V: 	default	
+[00:00:10]: 		K: 	grassgekkos	 V: 	default	
+[00:00:10]: 		K: 	hallowed_nights	 V: 	default	
+[00:00:10]: 		K: 	has_ocean	 V: 	true	
+[00:00:10]: 		K: 	healthpenalty	 V: 	always	
+[00:00:10]: 		K: 	hound_mounds	 V: 	default	
+[00:00:10]: 		K: 	houndmound	 V: 	default	
+[00:00:10]: 		K: 	hounds	 V: 	default	
+[00:00:10]: 		K: 	hunger	 V: 	default	
+[00:00:10]: 		K: 	hunt	 V: 	default	
+[00:00:10]: 		K: 	junkyard	 V: 	default	
+[00:00:10]: 		K: 	keep_disconnected_tiles	 V: 	true	
+[00:00:10]: 		K: 	klaus	 V: 	default	
+[00:00:10]: 		K: 	krampus	 V: 	default	
+[00:00:10]: 		K: 	layout_mode	 V: 	LinkNodesByKeys	
+[00:00:10]: 		K: 	lessdamagetaken	 V: 	none	
+[00:00:10]: 		K: 	liefs	 V: 	default	
+[00:00:10]: 		K: 	lightcrab_portalrate	 V: 	default	
+[00:00:10]: 		K: 	lightning	 V: 	default	
+[00:00:10]: 		K: 	lightninggoat	 V: 	default	
+[00:00:10]: 		K: 	loop	 V: 	default	
+[00:00:10]: 		K: 	lunarhail_frequency	 V: 	default	
+[00:00:10]: 		K: 	lureplants	 V: 	default	
+[00:00:10]: 		K: 	malbatross	 V: 	default	
+[00:00:10]: 		K: 	marshbush	 V: 	default	
+[00:00:10]: 		K: 	merm	 V: 	default	
+[00:00:10]: 		K: 	merms	 V: 	default	
+[00:00:10]: 		K: 	meteorshowers	 V: 	default	
+[00:00:10]: 		K: 	meteorspawner	 V: 	default	
+[00:00:10]: 		K: 	moles	 V: 	default	
+[00:00:10]: 		K: 	moles_setting	 V: 	default	
+[00:00:10]: 		K: 	monkeytail_portalrate	 V: 	default	
+[00:00:10]: 		K: 	moon_berrybush	 V: 	default	
+[00:00:10]: 		K: 	moon_bullkelp	 V: 	default	
+[00:00:10]: 		K: 	moon_carrot	 V: 	default	
+[00:00:10]: 		K: 	moon_fissure	 V: 	default	
+[00:00:10]: 		K: 	moon_fruitdragon	 V: 	default	
+[00:00:10]: 		K: 	moon_hotspring	 V: 	default	
+[00:00:10]: 		K: 	moon_rock	 V: 	default	
+[00:00:10]: 		K: 	moon_sapling	 V: 	default	
+[00:00:10]: 		K: 	moon_spider	 V: 	default	
+[00:00:10]: 		K: 	moon_spiders	 V: 	default	
+[00:00:10]: 		K: 	moon_starfish	 V: 	default	
+[00:00:10]: 		K: 	moon_tree	 V: 	default	
+[00:00:10]: 		K: 	moon_tree_regrowth	 V: 	default	
+[00:00:10]: 		K: 	mosquitos	 V: 	default	
+[00:00:10]: 		K: 	mushroom	 V: 	default	
+[00:00:10]: 		K: 	mutated_bearger	 V: 	default	
+[00:00:10]: 		K: 	mutated_bird_gestalt	 V: 	default	
+[00:00:10]: 		K: 	mutated_birds	 V: 	default	
+[00:00:10]: 		K: 	mutated_buzzard_gestalt	 V: 	default	
+[00:00:10]: 		K: 	mutated_deerclops	 V: 	default	
+[00:00:10]: 		K: 	mutated_hounds	 V: 	default	
+[00:00:10]: 		K: 	mutated_merm	 V: 	default	
+[00:00:10]: 		K: 	mutated_spiderqueen	 V: 	default	
+[00:00:10]: 		K: 	mutated_warg	 V: 	default	
+[00:00:10]: 		K: 	no_joining_islands	 V: 	true	
+[00:00:10]: 		K: 	no_wormholes_to_disconnected_tiles	 V: 	true	
+[00:00:10]: 		K: 	ocean_bullkelp	 V: 	default	
+[00:00:10]: 		K: 	ocean_otterdens	 V: 	default	
+[00:00:10]: 		K: 	ocean_seastack	 V: 	ocean_default	
+[00:00:10]: 		K: 	ocean_shoal	 V: 	default	
+[00:00:10]: 		K: 	ocean_waterplant	 V: 	ocean_default	
+[00:00:10]: 		K: 	ocean_wobsterden	 V: 	default	
+[00:00:10]: 		K: 	otters_setting	 V: 	default	
+[00:00:10]: 		K: 	palmcone_seed_portalrate	 V: 	default	
+[00:00:10]: 		K: 	palmconetree	 V: 	default	
+[00:00:10]: 		K: 	palmconetree_regrowth	 V: 	default	
+[00:00:10]: 		K: 	penguins	 V: 	default	
+[00:00:10]: 		K: 	penguins_moon	 V: 	default	
+[00:00:10]: 		K: 	perd	 V: 	default	
+[00:00:10]: 		K: 	petrification	 V: 	default	
+[00:00:10]: 		K: 	pigs	 V: 	default	
+[00:00:10]: 		K: 	pigs_setting	 V: 	default	
+[00:00:10]: 		K: 	pirateraids	 V: 	default	
+[00:00:10]: 		K: 	ponds	 V: 	default	
+[00:00:10]: 		K: 	portal_spawnrate	 V: 	default	
+[00:00:10]: 		K: 	portalresurection	 V: 	always	
+[00:00:10]: 		K: 	powder_monkey_portalrate	 V: 	default	
+[00:00:10]: 		K: 	prefabswaps_start	 V: 	default	
+[00:00:10]: 		K: 	rabbits	 V: 	default	
+[00:00:10]: 		K: 	rabbits_setting	 V: 	default	
+[00:00:10]: 		K: 	reeds	 V: 	default	
+[00:00:10]: 		K: 	reeds_regrowth	 V: 	default	
+[00:00:10]: 		K: 	regrowth	 V: 	default	
+[00:00:10]: 		K: 	resettime	 V: 	none	
+[00:00:10]: 		K: 	rifts_enabled	 V: 	default	
+[00:00:10]: 		K: 	rifts_frequency	 V: 	default	
+[00:00:10]: 		K: 	roads	 V: 	default	
+[00:00:10]: 		K: 	rock	 V: 	default	
+[00:00:10]: 		K: 	rock_ice	 V: 	default	
+[00:00:10]: 		K: 	saltstack_regrowth	 V: 	default	
+[00:00:10]: 		K: 	sapling	 V: 	default	
+[00:00:10]: 		K: 	season_start	 V: 	default	
+[00:00:10]: 		K: 	seasonalstartingitems	 V: 	default	
+[00:00:10]: 		K: 	shadowcreatures	 V: 	default	
+[00:00:10]: 		K: 	sharkboi	 V: 	default	
+[00:00:10]: 		K: 	sharks	 V: 	default	
+[00:00:10]: 		K: 	spawnmode	 V: 	fixed	
+[00:00:10]: 		K: 	spawnprotection	 V: 	default	
+[00:00:10]: 		K: 	specialevent	 V: 	default	
+[00:00:10]: 		K: 	spider_warriors	 V: 	default	
+[00:00:10]: 		K: 	spiderqueen	 V: 	default	
+[00:00:10]: 		K: 	spiders	 V: 	default	
+[00:00:10]: 		K: 	spiders_setting	 V: 	default	
+[00:00:10]: 		K: 	spring	 V: 	default	
+[00:00:10]: 		K: 	squid	 V: 	default	
+[00:00:10]: 		K: 	stageplays	 V: 	default	
+[00:00:10]: 		K: 	start_location	 V: 	default	
+[00:00:10]: 		K: 	summer	 V: 	default	
+[00:00:10]: 		K: 	summerhounds	 V: 	default	
+[00:00:10]: 		K: 	tallbirds	 V: 	default	
+[00:00:10]: 		K: 	task_set	 V: 	default	
+[00:00:10]: 		K: 	temperaturedamage	 V: 	default	
+[00:00:10]: 		K: 	tentacles	 V: 	default	
+[00:00:10]: 		K: 	terrariumchest	 V: 	default	
+[00:00:10]: 		K: 	touchstone	 V: 	default	
+[00:00:10]: 		K: 	trees	 V: 	default	
+[00:00:10]: 		K: 	tumbleweed	 V: 	default	
+[00:00:10]: 		K: 	twiggytrees_regrowth	 V: 	default	
+[00:00:10]: 		K: 	walrus	 V: 	default	
+[00:00:10]: 		K: 	walrus_setting	 V: 	default	
+[00:00:10]: 		K: 	wanderingtrader_enabled	 V: 	always	
+[00:00:10]: 		K: 	wasps	 V: 	default	
+[00:00:10]: 		K: 	weather	 V: 	default	
+[00:00:10]: 		K: 	wildfires	 V: 	default	
+[00:00:10]: 		K: 	winter	 V: 	default	
+[00:00:10]: 		K: 	winterhounds	 V: 	default	
+[00:00:10]: 		K: 	winters_feast	 V: 	default	
+[00:00:10]: 		K: 	wobsters	 V: 	default	
+[00:00:10]: 		K: 	world_size	 V: 	default	
+[00:00:10]: 		K: 	wormhole_prefab	 V: 	wormhole	
+[00:00:10]: 		K: 	year_of_the_beefalo	 V: 	default	
+[00:00:10]: 		K: 	year_of_the_bunnyman	 V: 	default	
+[00:00:10]: 		K: 	year_of_the_carrat	 V: 	default	
+[00:00:10]: 		K: 	year_of_the_catcoon	 V: 	default	
+[00:00:10]: 		K: 	year_of_the_dragonfly	 V: 	default	
+[00:00:10]: 		K: 	year_of_the_gobbler	 V: 	default	
+[00:00:10]: 		K: 	year_of_the_knight	 V: 	default	
+[00:00:10]: 		K: 	year_of_the_pig	 V: 	default	
+[00:00:10]: 		K: 	year_of_the_snake	 V: 	default	
+[00:00:10]: 		K: 	year_of_the_varg	 V: 	default	
+[00:00:10]: 	K: 	playstyle	 V: 	endless	
+[00:00:10]: 	K: 	random_set_pieces	 V: 	table: 000000000E7A90D0	
+[00:00:10]: 		K: 	1	 V: 	Sculptures_2	
+[00:00:10]: 		K: 	2	 V: 	Sculptures_3	
+[00:00:10]: 		K: 	3	 V: 	Sculptures_4	
+[00:00:10]: 		K: 	4	 V: 	Sculptures_5	
+[00:00:10]: 		K: 	5	 V: 	Chessy_1	
+[00:00:10]: 		K: 	6	 V: 	Chessy_2	
+[00:00:10]: 		K: 	7	 V: 	Chessy_3	
+[00:00:10]: 		K: 	8	 V: 	Chessy_4	
+[00:00:10]: 		K: 	9	 V: 	Chessy_5	
+[00:00:10]: 		K: 	10	 V: 	Chessy_6	
+[00:00:10]: 		K: 	11	 V: 	Maxwell1	
+[00:00:10]: 		K: 	12	 V: 	Maxwell2	
+[00:00:10]: 		K: 	13	 V: 	Maxwell3	
+[00:00:10]: 		K: 	14	 V: 	Maxwell4	
+[00:00:10]: 		K: 	15	 V: 	Maxwell6	
+[00:00:10]: 		K: 	16	 V: 	Maxwell7	
+[00:00:10]: 		K: 	17	 V: 	Warzone_1	
+[00:00:10]: 		K: 	18	 V: 	Warzone_2	
+[00:00:10]: 		K: 	19	 V: 	Warzone_3	
+[00:00:10]: 	K: 	required_prefabs	 V: 	table: 000000000E7A91C0	
+[00:00:10]: 		K: 	1	 V: 	multiplayer_portal	
+[00:00:10]: 	K: 	required_setpieces	 V: 	table: 000000000E7A9530	
+[00:00:10]: 		K: 	1	 V: 	Sculptures_1	
+[00:00:10]: 		K: 	2	 V: 	Maxwell5	
+[00:00:10]: 	K: 	settings_desc	 V: 	A never-ending Don't Starve sandbox.
+Resurrection is always available via the Florid Postern.	
+[00:00:10]: 	K: 	settings_id	 V: 	ENDLESS	
+[00:00:10]: 	K: 	settings_name	 V: 	Endless	
+[00:00:10]: 	K: 	substitutes	 V: 	table: 000000000E7A8B80	
+[00:00:10]: 	K: 	version	 V: 	4	
+[00:00:10]: 	K: 	worldgen_desc	 V: 	A never-ending Don't Starve sandbox.
+Resurrection is always available via the Florid Postern.	
+[00:00:10]: 	K: 	worldgen_id	 V: 	ENDLESS	
+[00:00:10]: 	K: 	worldgen_name	 V: 	Endless	
+[00:00:10]: Loaded and applied level data override from ../leveldataoverride.lua	
+[00:00:10]: Overwriting savedata with level data file.	
+[00:00:10]: Not applying world gen overrides.	
+[00:00:10]: [IPC] Signal 'DST_Master_WorldGen' opened  #0000000000000A74
+[00:00:10]: [IPC] Sending signal... #0000000000000A74
+[00:00:10]: WorldSim::SimThread::SimThread()
+[00:00:10]: ABOUT TO INSTALL STACKTRACE
+[00:00:10]: DoLuaFile scripts/stacktrace.lua
+[00:00:10]: DoLuaFile loading buffer scripts/stacktrace.lua
+[00:00:10]: INSTALLED STACKTRACE
+[00:00:10]: Engine Seed: (1782914062 + 4055850680) & 0x7FFFFFFF = 1543797446
+[00:00:10]: WorldSim::SimThread::SimThread() complete
+[00:00:10]: THREAD - started 'WorldSim' (11296)
+[00:00:10]: WorldSim::SimThread::Main()
+[00:00:10]: DoLuaFile scripts/worldgen_main.lua
+[00:00:10]: DoLuaFile loading buffer scripts/worldgen_main.lua
+[00:00:10]: Check for write access: TRUE
+[00:00:10]: Check for read access: TRUE
+[00:00:10]: Available disk space for save files: 259515 MB
+[00:00:10]: ModIndex: Load sequence finished successfully.	
+[00:00:10]: Reset() returning
+[00:00:10]: DLC enabled : 	false	
+[00:00:10]:   taskgrouplist:	default	Together	
+[00:00:10]:   taskgrouplist:	classic	Classic	
+[00:00:10]:   taskgrouplist:	cave_default	Underground	
+[00:00:10]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:00:10]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:00:10]: running worldgen_main.lua
+	
+[00:00:10]: SEED = 	1543797446	
+[00:00:10]: Generating world with these parameters:	
+[00:00:10]: level_type	SURVIVAL	
+[00:00:10]: level_data:	
+[00:00:10]: 	K: 	desc	 V: 	A never-ending Don't Starve sandbox.
+Resurrection is always available via the Florid Postern.	
+[00:00:10]: 	K: 	hideminimap	 V: 	false	
+[00:00:10]: 	K: 	id	 V: 	ENDLESS	
+[00:00:10]: 	K: 	location	 V: 	forest	
+[00:00:10]: 	K: 	max_playlist_position	 V: 	999	
+[00:00:10]: 	K: 	min_playlist_position	 V: 	0	
+[00:00:10]: 	K: 	name	 V: 	Endless	
+[00:00:10]: 	K: 	numrandom_set_pieces	 V: 	4	
+[00:00:10]: 	K: 	override_level_string	 V: 	false	
+[00:00:10]: 	K: 	overrides	 V: 	table: 000000001BC0F090	
+[00:00:10]: 		K: 	alternatehunt	 V: 	default	
+[00:00:10]: 		K: 	angrybees	 V: 	default	
+[00:00:10]: 		K: 	antliontribute	 V: 	default	
+[00:00:10]: 		K: 	autumn	 V: 	default	
+[00:00:10]: 		K: 	balatro	 V: 	default	
+[00:00:10]: 		K: 	bananabush_portalrate	 V: 	default	
+[00:00:10]: 		K: 	basicresource_regrowth	 V: 	always	
+[00:00:10]: 		K: 	bats_setting	 V: 	default	
+[00:00:10]: 		K: 	bearger	 V: 	default	
+[00:00:10]: 		K: 	beefalo	 V: 	default	
+[00:00:10]: 		K: 	beefaloheat	 V: 	default	
+[00:00:10]: 		K: 	beequeen	 V: 	default	
+[00:00:10]: 		K: 	bees	 V: 	default	
+[00:00:10]: 		K: 	bees_setting	 V: 	default	
+[00:00:10]: 		K: 	berrybush	 V: 	default	
+[00:00:10]: 		K: 	birds	 V: 	default	
+[00:00:10]: 		K: 	boons	 V: 	default	
+[00:00:10]: 		K: 	branching	 V: 	default	
+[00:00:10]: 		K: 	brightmarecreatures	 V: 	default	
+[00:00:10]: 		K: 	bunnymen_setting	 V: 	default	
+[00:00:10]: 		K: 	butterfly	 V: 	default	
+[00:00:10]: 		K: 	buzzard	 V: 	default	
+[00:00:10]: 		K: 	cactus	 V: 	default	
+[00:00:10]: 		K: 	cactus_regrowth	 V: 	default	
+[00:00:10]: 		K: 	carrot	 V: 	default	
+[00:00:10]: 		K: 	carrots_regrowth	 V: 	default	
+[00:00:10]: 		K: 	catcoon	 V: 	default	
+[00:00:10]: 		K: 	catcoons	 V: 	default	
+[00:00:10]: 		K: 	chess	 V: 	default	
+[00:00:10]: 		K: 	cookiecutters	 V: 	default	
+[00:00:10]: 		K: 	crabking	 V: 	default	
+[00:00:10]: 		K: 	crow_carnival	 V: 	default	
+[00:00:10]: 		K: 	darkness	 V: 	default	
+[00:00:10]: 		K: 	day	 V: 	default	
+[00:00:10]: 		K: 	daywalker2	 V: 	default	
+[00:00:10]: 		K: 	deciduousmonster	 V: 	default	
+[00:00:10]: 		K: 	deciduoustree_regrowth	 V: 	default	
+[00:00:10]: 		K: 	deerclops	 V: 	default	
+[00:00:10]: 		K: 	dragonfly	 V: 	default	
+[00:00:10]: 		K: 	dropeverythingondespawn	 V: 	default	
+[00:00:10]: 		K: 	evergreen_regrowth	 V: 	default	
+[00:00:10]: 		K: 	extrastartingitems	 V: 	default	
+[00:00:10]: 		K: 	eyeofterror	 V: 	default	
+[00:00:10]: 		K: 	fishschools	 V: 	default	
+[00:00:10]: 		K: 	flint	 V: 	default	
+[00:00:10]: 		K: 	flowers	 V: 	default	
+[00:00:10]: 		K: 	flowers_regrowth	 V: 	default	
+[00:00:10]: 		K: 	frograin	 V: 	default	
+[00:00:10]: 		K: 	frogs	 V: 	default	
+[00:00:10]: 		K: 	fruitfly	 V: 	default	
+[00:00:10]: 		K: 	ghostenabled	 V: 	always	
+[00:00:10]: 		K: 	ghostsanitydrain	 V: 	none	
+[00:00:10]: 		K: 	gnarwail	 V: 	default	
+[00:00:10]: 		K: 	goosemoose	 V: 	default	
+[00:00:10]: 		K: 	grass	 V: 	default	
+[00:00:10]: 		K: 	grassgekkos	 V: 	default	
+[00:00:10]: 		K: 	hallowed_nights	 V: 	default	
+[00:00:10]: 		K: 	has_ocean	 V: 	true	
+[00:00:10]: 		K: 	healthpenalty	 V: 	always	
+[00:00:10]: 		K: 	hound_mounds	 V: 	default	
+[00:00:10]: 		K: 	houndmound	 V: 	default	
+[00:00:10]: 		K: 	hounds	 V: 	default	
+[00:00:10]: 		K: 	hunger	 V: 	default	
+[00:00:10]: 		K: 	hunt	 V: 	default	
+[00:00:10]: 		K: 	junkyard	 V: 	default	
+[00:00:10]: 		K: 	keep_disconnected_tiles	 V: 	true	
+[00:00:10]: 		K: 	klaus	 V: 	default	
+[00:00:10]: 		K: 	krampus	 V: 	default	
+[00:00:10]: 		K: 	layout_mode	 V: 	LinkNodesByKeys	
+[00:00:10]: 		K: 	lessdamagetaken	 V: 	none	
+[00:00:10]: 		K: 	liefs	 V: 	default	
+[00:00:10]: 		K: 	lightcrab_portalrate	 V: 	default	
+[00:00:10]: 		K: 	lightning	 V: 	default	
+[00:00:10]: 		K: 	lightninggoat	 V: 	default	
+[00:00:10]: 		K: 	loop	 V: 	default	
+[00:00:10]: 		K: 	lunarhail_frequency	 V: 	default	
+[00:00:10]: 		K: 	lureplants	 V: 	default	
+[00:00:10]: 		K: 	malbatross	 V: 	default	
+[00:00:10]: 		K: 	marshbush	 V: 	default	
+[00:00:10]: 		K: 	merm	 V: 	default	
+[00:00:10]: 		K: 	merms	 V: 	default	
+[00:00:10]: 		K: 	meteorshowers	 V: 	default	
+[00:00:10]: 		K: 	meteorspawner	 V: 	default	
+[00:00:10]: 		K: 	moles	 V: 	default	
+[00:00:10]: 		K: 	moles_setting	 V: 	default	
+[00:00:10]: 		K: 	monkeytail_portalrate	 V: 	default	
+[00:00:10]: 		K: 	moon_berrybush	 V: 	default	
+[00:00:10]: 		K: 	moon_bullkelp	 V: 	default	
+[00:00:10]: 		K: 	moon_carrot	 V: 	default	
+[00:00:10]: 		K: 	moon_fissure	 V: 	default	
+[00:00:10]: 		K: 	moon_fruitdragon	 V: 	default	
+[00:00:10]: 		K: 	moon_hotspring	 V: 	default	
+[00:00:10]: 		K: 	moon_rock	 V: 	default	
+[00:00:10]: 		K: 	moon_sapling	 V: 	default	
+[00:00:10]: 		K: 	moon_spider	 V: 	default	
+[00:00:10]: 		K: 	moon_spiders	 V: 	default	
+[00:00:10]: 		K: 	moon_starfish	 V: 	default	
+[00:00:10]: 		K: 	moon_tree	 V: 	default	
+[00:00:10]: 		K: 	moon_tree_regrowth	 V: 	default	
+[00:00:10]: 		K: 	mosquitos	 V: 	default	
+[00:00:10]: 		K: 	mushroom	 V: 	default	
+[00:00:10]: 		K: 	mutated_bearger	 V: 	default	
+[00:00:10]: 		K: 	mutated_bird_gestalt	 V: 	default	
+[00:00:10]: 		K: 	mutated_birds	 V: 	default	
+[00:00:10]: 		K: 	mutated_buzzard_gestalt	 V: 	default	
+[00:00:10]: 		K: 	mutated_deerclops	 V: 	default	
+[00:00:10]: 		K: 	mutated_hounds	 V: 	default	
+[00:00:10]: 		K: 	mutated_merm	 V: 	default	
+[00:00:10]: 		K: 	mutated_spiderqueen	 V: 	default	
+[00:00:10]: 		K: 	mutated_warg	 V: 	default	
+[00:00:10]: 		K: 	no_joining_islands	 V: 	true	
+[00:00:10]: 		K: 	no_wormholes_to_disconnected_tiles	 V: 	true	
+[00:00:10]: 		K: 	ocean_bullkelp	 V: 	default	
+[00:00:10]: 		K: 	ocean_otterdens	 V: 	default	
+[00:00:10]: 		K: 	ocean_seastack	 V: 	ocean_default	
+[00:00:10]: 		K: 	ocean_shoal	 V: 	default	
+[00:00:10]: 		K: 	ocean_waterplant	 V: 	ocean_default	
+[00:00:10]: 		K: 	ocean_wobsterden	 V: 	default	
+[00:00:10]: 		K: 	otters_setting	 V: 	default	
+[00:00:10]: 		K: 	palmcone_seed_portalrate	 V: 	default	
+[00:00:10]: 		K: 	palmconetree	 V: 	default	
+[00:00:10]: 		K: 	palmconetree_regrowth	 V: 	default	
+[00:00:10]: 		K: 	penguins	 V: 	default	
+[00:00:10]: 		K: 	penguins_moon	 V: 	default	
+[00:00:10]: 		K: 	perd	 V: 	default	
+[00:00:10]: 		K: 	petrification	 V: 	default	
+[00:00:10]: 		K: 	pigs	 V: 	default	
+[00:00:10]: 		K: 	pigs_setting	 V: 	default	
+[00:00:10]: 		K: 	pirateraids	 V: 	default	
+[00:00:10]: 		K: 	ponds	 V: 	default	
+[00:00:10]: 		K: 	portal_spawnrate	 V: 	default	
+[00:00:10]: 		K: 	portalresurection	 V: 	always	
+[00:00:10]: 		K: 	powder_monkey_portalrate	 V: 	default	
+[00:00:10]: 		K: 	prefabswaps_start	 V: 	default	
+[00:00:10]: 		K: 	rabbits	 V: 	default	
+[00:00:10]: 		K: 	rabbits_setting	 V: 	default	
+[00:00:10]: 		K: 	reeds	 V: 	default	
+[00:00:10]: 		K: 	reeds_regrowth	 V: 	default	
+[00:00:10]: 		K: 	regrowth	 V: 	default	
+[00:00:10]: 		K: 	resettime	 V: 	none	
+[00:00:10]: 		K: 	rifts_enabled	 V: 	default	
+[00:00:10]: 		K: 	rifts_frequency	 V: 	default	
+[00:00:10]: 		K: 	roads	 V: 	default	
+[00:00:10]: 		K: 	rock	 V: 	default	
+[00:00:10]: 		K: 	rock_ice	 V: 	default	
+[00:00:10]: 		K: 	saltstack_regrowth	 V: 	default	
+[00:00:10]: 		K: 	sapling	 V: 	default	
+[00:00:10]: 		K: 	season_start	 V: 	default	
+[00:00:10]: 		K: 	seasonalstartingitems	 V: 	default	
+[00:00:10]: 		K: 	shadowcreatures	 V: 	default	
+[00:00:10]: 		K: 	sharkboi	 V: 	default	
+[00:00:10]: 		K: 	sharks	 V: 	default	
+[00:00:10]: 		K: 	spawnmode	 V: 	fixed	
+[00:00:10]: 		K: 	spawnprotection	 V: 	default	
+[00:00:10]: 		K: 	specialevent	 V: 	default	
+[00:00:10]: 		K: 	spider_warriors	 V: 	default	
+[00:00:10]: 		K: 	spiderqueen	 V: 	default	
+[00:00:10]: 		K: 	spiders	 V: 	default	
+[00:00:10]: 		K: 	spiders_setting	 V: 	default	
+[00:00:10]: 		K: 	spring	 V: 	default	
+[00:00:10]: 		K: 	squid	 V: 	default	
+[00:00:10]: 		K: 	stageplays	 V: 	default	
+[00:00:10]: 		K: 	start_location	 V: 	default	
+[00:00:10]: 		K: 	summer	 V: 	default	
+[00:00:10]: 		K: 	summerhounds	 V: 	default	
+[00:00:10]: 		K: 	tallbirds	 V: 	default	
+[00:00:10]: 		K: 	task_set	 V: 	default	
+[00:00:10]: 		K: 	temperaturedamage	 V: 	default	
+[00:00:10]: 		K: 	tentacles	 V: 	default	
+[00:00:10]: 		K: 	terrariumchest	 V: 	default	
+[00:00:10]: 		K: 	touchstone	 V: 	default	
+[00:00:10]: 		K: 	trees	 V: 	default	
+[00:00:10]: 		K: 	tumbleweed	 V: 	default	
+[00:00:10]: 		K: 	twiggytrees_regrowth	 V: 	default	
+[00:00:10]: 		K: 	walrus	 V: 	default	
+[00:00:10]: 		K: 	walrus_setting	 V: 	default	
+[00:00:10]: 		K: 	wanderingtrader_enabled	 V: 	always	
+[00:00:10]: 		K: 	wasps	 V: 	default	
+[00:00:10]: 		K: 	weather	 V: 	default	
+[00:00:10]: 		K: 	wildfires	 V: 	default	
+[00:00:10]: 		K: 	winter	 V: 	default	
+[00:00:10]: 		K: 	winterhounds	 V: 	default	
+[00:00:10]: 		K: 	winters_feast	 V: 	default	
+[00:00:10]: 		K: 	wobsters	 V: 	default	
+[00:00:10]: 		K: 	world_size	 V: 	default	
+[00:00:10]: 		K: 	wormhole_prefab	 V: 	wormhole	
+[00:00:10]: 		K: 	year_of_the_beefalo	 V: 	default	
+[00:00:10]: 		K: 	year_of_the_bunnyman	 V: 	default	
+[00:00:10]: 		K: 	year_of_the_carrat	 V: 	default	
+[00:00:10]: 		K: 	year_of_the_catcoon	 V: 	default	
+[00:00:10]: 		K: 	year_of_the_dragonfly	 V: 	default	
+[00:00:10]: 		K: 	year_of_the_gobbler	 V: 	default	
+[00:00:10]: 		K: 	year_of_the_knight	 V: 	default	
+[00:00:10]: 		K: 	year_of_the_pig	 V: 	default	
+[00:00:10]: 		K: 	year_of_the_snake	 V: 	default	
+[00:00:10]: 		K: 	year_of_the_varg	 V: 	default	
+[00:00:10]: 	K: 	playstyle	 V: 	endless	
+[00:00:10]: 	K: 	random_set_pieces	 V: 	table: 000000001BC0C9D0	
+[00:00:10]: 		K: 	1	 V: 	Sculptures_2	
+[00:00:10]: 		K: 	2	 V: 	Sculptures_3	
+[00:00:10]: 		K: 	3	 V: 	Sculptures_4	
+[00:00:10]: 		K: 	4	 V: 	Sculptures_5	
+[00:00:10]: 		K: 	5	 V: 	Chessy_1	
+[00:00:10]: 		K: 	6	 V: 	Chessy_2	
+[00:00:10]: 		K: 	7	 V: 	Chessy_3	
+[00:00:10]: 		K: 	8	 V: 	Chessy_4	
+[00:00:10]: 		K: 	9	 V: 	Chessy_5	
+[00:00:10]: 		K: 	10	 V: 	Chessy_6	
+[00:00:10]: 		K: 	11	 V: 	Maxwell1	
+[00:00:10]: 		K: 	12	 V: 	Maxwell2	
+[00:00:10]: 		K: 	13	 V: 	Maxwell3	
+[00:00:10]: 		K: 	14	 V: 	Maxwell4	
+[00:00:10]: 		K: 	15	 V: 	Maxwell6	
+[00:00:10]: 		K: 	16	 V: 	Maxwell7	
+[00:00:10]: 		K: 	17	 V: 	Warzone_1	
+[00:00:10]: 		K: 	18	 V: 	Warzone_2	
+[00:00:10]: 		K: 	19	 V: 	Warzone_3	
+[00:00:10]: 	K: 	required_prefabs	 V: 	table: 000000001BC0D470	
+[00:00:10]: 		K: 	1	 V: 	multiplayer_portal	
+[00:00:10]: 	K: 	required_setpieces	 V: 	table: 000000001BC0D4C0	
+[00:00:10]: 		K: 	1	 V: 	Sculptures_1	
+[00:00:10]: 		K: 	2	 V: 	Maxwell5	
+[00:00:10]: 	K: 	settings_desc	 V: 	A never-ending Don't Starve sandbox.
+Resurrection is always available via the Florid Postern.	
+[00:00:10]: 	K: 	settings_id	 V: 	ENDLESS	
+[00:00:10]: 	K: 	settings_name	 V: 	Endless	
+[00:00:10]: 	K: 	substitutes	 V: 	table: 000000001BC0CF70	
+[00:00:10]: 	K: 	version	 V: 	4	
+[00:00:10]: 	K: 	worldgen_desc	 V: 	A never-ending Don't Starve sandbox.
+Resurrection is always available via the Florid Postern.	
+[00:00:10]: 	K: 	worldgen_id	 V: 	ENDLESS	
+[00:00:10]: 	K: 	worldgen_name	 V: 	Endless	
+[00:00:10]: 
+#######
+#
+# Generating SURVIVAL Mode Level
+#
+#######
+	
+[00:00:10]: Prefab Swap Selection: grass gekko	
+[00:00:10]: Prefab Swap Selection: regular twigs	
+[00:00:10]: Prefab Swap Selection: juicy berries	
+[00:00:10]: Sculptures_1 added to task Make a pick	
+[00:00:10]: Maxwell5 added to task Dig that rock	
+[00:00:10]: Chessy_5 added to task Make a pick	
+[00:00:10]: Chessy_4 added to task Mole Colony Rocks	
+[00:00:10]: Warzone_3 added to task Squeltch	
+[00:00:10]: Maxwell6 added to task Squeltch	
+[00:00:10]: New size:	425	default	
+[00:00:10]: Creating story...	
+[00:00:10]: [Story Gen] Generate nodes. Starting at: 'Make a pick'	
+[00:00:10]: [Story Gen] LinkNodesByKeys	
+[00:00:10]: Finding valid start task...	
+[00:00:10]:    ...picked 	Make a pick	
+[00:00:10]: Has start node	Clearing	
+[00:00:10]: Adding Background Nodes	
+[00:00:10]: [Story Gen] Adding Cove Nodes	
+[00:00:10]: [Ocean] Processing ocean fake room content.	
+[00:00:10]: [WorldSimActual::WorldGen_InitializeNodePoints]
+[00:00:10]: [WorldSimActual::WorldGen_VoronoiPass]
+[00:00:10]: GenerateVoronoiMap [100]:
+[00:00:11]: ...Done.
+[00:00:11]: [Story Gen] Finding nodes on mainland to connect a region to.	
+[00:00:11]: [Story Gen] Generate nodes. Starting at: 'MoonIsland_IslandShards'	
+[00:00:11]: [Story Gen] RestrictNodesByKey	
+[00:00:11]: [Story Gen] Adding Cove Nodes	
+[00:00:11]: [WorldSimActual::WorldGen_AddNewPositions]
+[00:00:11]: [WorldSimActual::WorldGen_VoronoiPass]
+[00:00:11]: GenerateVoronoiMap [50]:
+[00:00:12]: ...Done.
+[00:00:12]: ... story created	
+[00:00:12]: Baking map...	425	
+[00:00:12]: [WorldSimActual::WorldGen_Commit] worldgen success.
+[00:00:12]: [WorldSimActual::ConvertToTileMap]
+[00:00:12]: [ConvertToTileMap]
+[00:00:12]: [WorldSimActual::ConvertToTileMap] complete
+[00:00:12]: [WorldSimActual::SeparateIslands]
+[00:00:12]: [SeparateIslands]
+[00:00:12]: [WorldSimActual::SeparateIslands] complete
+[00:00:12]: Map Baked!	
+[00:00:12]: [WorldSimActual::ForceConnectivity]
+[00:00:12]: [GenerateLandmasses]
+[00:00:12]: [GenerateLandmasses] islands: 13
+[00:00:12]: [MergeConnectedLandmasses] false
+[00:00:12]: [WorldSimActual::ForceConnectivity] complete
+[00:00:12]: [WorldSimActual::DrawRoads]
+[00:00:12]: [DrawRoads]
+[00:00:12]: [WorldSimActual::DrawRoads] complete
+[00:00:12]: Encoding...	
+[00:00:12]: [WorldSimActual::CreateNodeIdTileMap]
+[00:00:12]: Encoding... DONE	
+[00:00:12]: Checking Tags	
+[00:00:12]: Tag: Labyrinth	
+[00:00:12]: Tag: Maze	
+[00:00:12]: Populating voronoi...	
+[00:00:12]: Warning! Could not find a spot for Charlie1 in node Frogs and bugs:BG_0:BGGrass	
+[00:00:12]: Warning! Could not find a spot for MooseNest in node Make a pick:2:BarePlain	
+[00:00:12]: Warning! Could not find a spot for LivingTree in node For a nice walk:8:DeepForest	
+[00:00:12]: Warning! Could not find a spot for junk_yard in node For a nice walk:7:DeepForest	
+[00:00:12]: [ReplaceSingleNonLandTiles] Validating...
+[00:00:12]: [ReplaceSingleNonLandTiles] Replaced 11 tiles.
+[00:00:12]: Not checking for disconnected tiles.	
+[00:00:13]: Badlands:5:DragonflyArena Cant process points	
+[00:00:13]: [Ocean] Placing ocean set pieces.	
+[00:00:13]: [Ocean] Placed 11 of 11 ocean set pieces.	
+[00:00:13]: [Ocean] Convert impassible to water...	
+[00:00:13]: [Ocean]  Square fill...	
+[00:00:13]: [Ocean]  Ground fill...	
+[00:00:14]: [Ocean]  Noise...	
+[00:00:14]: [Ocean]  Blend...	
+[00:00:14]: [Ocean]  Adding shoreline...	
+[00:00:14]: [Ocean] Void Outline...	
+[00:00:14]: [Ocean] Populating the ocean with lots of fun things to do...	
+[00:00:14]: [Ocean] Placing ocean set pieces.	
+[00:00:14]: [Ocean] Placed 9 of 9 ocean set pieces.	
+[00:00:14]: [Ocean] Placing ocean set pieces.	
+[00:00:14]: [Ocean] Placed 1 of 1 ocean set pieces.	
+[00:00:14]: [Ocean] Placing ocean set pieces.	
+[00:00:14]: [Ocean] Placed 3 of 3 ocean set pieces.	
+[00:00:14]: Checking Required Prefab moon_altar_rock_glass has at least 1 instances (1 found).	
+[00:00:14]: Checking Required Prefab sculpture_bishop has at least 1 instances (1 found).	
+[00:00:14]: Checking Required Prefab pigking has at least 1 instances (1 found).	
+[00:00:14]: Checking Required Prefab moon_fissure has at least 2 instances (86 found).	
+[00:00:14]: Checking Required Prefab monkeyqueen has at least 1 instances (1 found).	
+[00:00:14]: Checking Required Prefab terrariumchest has at least 1 instances (1 found).	
+[00:00:14]: Checking Required Prefab gravestone has at least 1 instances (21 found).	
+[00:00:14]: Checking Required Prefab statueglommer has at least 1 instances (1 found).	
+[00:00:14]: Checking Required Prefab waterplant has at least 1 instances (181 found).	
+[00:00:14]: Checking Required Prefab balatro_machine has at least 1 instances (1 found).	
+[00:00:14]: Checking Required Prefab sculpture_rook has at least 1 instances (1 found).	
+[00:00:14]: Checking Required Prefab hermithouse_construction1 has at least 1 instances (1 found).	
+[00:00:14]: Checking Required Prefab moon_altar_rock_seed has at least 1 instances (1 found).	
+[00:00:14]: Checking Required Prefab charlie_stage_post has at least 1 instances (0 found).	
+[00:00:14]: PANIC: missing required prefab [charlie_stage_post]! Expected 1, got 0	
+[00:00:14]: An error occured during world gen we will retry! [was 	1	 of 	5	]	
+[00:00:14]: New size:	425	default	
+[00:00:14]: Creating story...	
+[00:00:14]: [Story Gen] Generate nodes. Starting at: 'Make a pick'	
+[00:00:14]: [Story Gen] LinkNodesByKeys	
+[00:00:14]: Finding valid start task...	
+[00:00:14]:    ...picked 	Make a pick	
+[00:00:14]: Has start node	Clearing	
+[00:00:14]: Adding Background Nodes	
+[00:00:14]: [Story Gen] Adding Cove Nodes	
+[00:00:14]: [Ocean] Processing ocean fake room content.	
+[00:00:14]: [WorldSimActual::WorldGen_InitializeNodePoints]
+[00:00:14]: [WorldSimActual::WorldGen_VoronoiPass]
+[00:00:14]: GenerateVoronoiMap [100]:
+[00:00:16]: ...Done.
+[00:00:16]: [Story Gen] Finding nodes on mainland to connect a region to.	
+[00:00:16]: [Story Gen] Generate nodes. Starting at: 'MoonIsland_IslandShards'	
+[00:00:16]: [Story Gen] RestrictNodesByKey	
+[00:00:16]: [Story Gen] Adding Cove Nodes	
+[00:00:16]: [WorldSimActual::WorldGen_AddNewPositions]
+[00:00:16]: [WorldSimActual::WorldGen_VoronoiPass]
+[00:00:16]: GenerateVoronoiMap [50]:
+[00:00:17]: ...Done.
+[00:00:17]: ... story created	
+[00:00:17]: Baking map...	425	
+[00:00:17]: [WorldSimActual::WorldGen_Commit] worldgen success.
+[00:00:17]: [WorldSimActual::ConvertToTileMap]
+[00:00:17]: [ConvertToTileMap]
+[00:00:17]: [WorldSimActual::ConvertToTileMap] complete
+[00:00:17]: [WorldSimActual::SeparateIslands]
+[00:00:17]: [SeparateIslands]
+[00:00:17]: [WorldSimActual::SeparateIslands] complete
+[00:00:17]: Map Baked!	
+[00:00:17]: [WorldSimActual::ForceConnectivity]
+[00:00:17]: [GenerateLandmasses]
+[00:00:17]: [GenerateLandmasses] islands: 13
+[00:00:17]: [MergeConnectedLandmasses] false
+[00:00:17]: [WorldSimActual::ForceConnectivity] complete
+[00:00:17]: [WorldSimActual::DrawRoads]
+[00:00:17]: [DrawRoads]
+[00:00:17]: [WorldSimActual::DrawRoads] complete
+[00:00:17]: Encoding...	
+[00:00:17]: [WorldSimActual::CreateNodeIdTileMap]
+[00:00:17]: Encoding... DONE	
+[00:00:17]: Checking Tags	
+[00:00:17]: Tag: Labyrinth	
+[00:00:17]: Tag: Maze	
+[00:00:17]: Populating voronoi...	
+[00:00:17]: Warning! Could not find a spot for Maxwell6 in node Squeltch:3:Marsh	
+[00:00:17]: [ReplaceSingleNonLandTiles] Validating...
+[00:00:17]: [ReplaceSingleNonLandTiles] Replaced 5 tiles.
+[00:00:17]: Not checking for disconnected tiles.	
+[00:00:17]: [Ocean] Placing ocean set pieces.	
+[00:00:17]: [Ocean] Placed 11 of 11 ocean set pieces.	
+[00:00:17]: [Ocean] Convert impassible to water...	
+[00:00:17]: [Ocean]  Square fill...	
+[00:00:18]: [Ocean]  Ground fill...	
+[00:00:18]: [Ocean]  Noise...	
+[00:00:18]: [Ocean]  Blend...	
+[00:00:18]: [Ocean]  Adding shoreline...	
+[00:00:19]: [Ocean] Void Outline...	
+[00:00:19]: [Ocean] Populating the ocean with lots of fun things to do...	
+[00:00:19]: [Ocean] Placing ocean set pieces.	
+[00:00:19]: [Ocean] Placed 9 of 9 ocean set pieces.	
+[00:00:19]: [Ocean] Placing ocean set pieces.	
+[00:00:19]: [Ocean] Placed 4 of 4 ocean set pieces.	
+[00:00:19]: [Ocean] Placing ocean set pieces.	
+[00:00:19]: [Ocean] Placed 3 of 3 ocean set pieces.	
+[00:00:19]: Checking Required Prefab moon_altar_rock_glass has at least 1 instances (1 found).	
+[00:00:19]: Checking Required Prefab sculpture_bishop has at least 1 instances (1 found).	
+[00:00:19]: Checking Required Prefab pigking has at least 1 instances (1 found).	
+[00:00:19]: Checking Required Prefab moon_fissure has at least 2 instances (84 found).	
+[00:00:19]: Checking Required Prefab monkeyqueen has at least 1 instances (1 found).	
+[00:00:19]: Checking Required Prefab terrariumchest has at least 1 instances (1 found).	
+[00:00:19]: Checking Required Prefab gravestone has at least 1 instances (19 found).	
+[00:00:19]: Checking Required Prefab statueglommer has at least 1 instances (1 found).	
+[00:00:19]: Checking Required Prefab waterplant has at least 1 instances (131 found).	
+[00:00:19]: Checking Required Prefab balatro_machine has at least 1 instances (1 found).	
+[00:00:19]: Checking Required Prefab sculpture_rook has at least 1 instances (1 found).	
+[00:00:19]: Checking Required Prefab hermithouse_construction1 has at least 1 instances (1 found).	
+[00:00:19]: Checking Required Prefab moon_altar_rock_seed has at least 1 instances (1 found).	
+[00:00:19]: Checking Required Prefab charlie_stage_post has at least 1 instances (1 found).	
+[00:00:19]: Checking Required Prefab statueharp_hedgespawner has at least 1 instances (1 found).	
+[00:00:19]: Checking Required Prefab crabking_spawner has at least 1 instances (1 found).	
+[00:00:19]: Checking Required Prefab moon_altar_rock_idol has at least 1 instances (1 found).	
+[00:00:19]: Checking Required Prefab junk_pile_big has at least 1 instances (1 found).	
+[00:00:19]: Checking Required Prefab sculpture_knight has at least 1 instances (1 found).	
+[00:00:19]: Checking Required Prefab oceanwhirlbigportal has at least 1 instances (1 found).	
+[00:00:19]: [ReplaceSingleNonLandTiles] Validating...
+[00:00:19]: [ReplaceSingleNonLandTiles] Replaced 1 tiles.
+[00:00:19]: Done forest map gen!	
+[00:00:19]: Checking map...	
+[00:00:19]: Generation complete, injecting world entities.	
+[00:00:19]: Injected world entities.	
+[00:00:19]: WorldSim::SimThread::Main() complete
+[00:00:19]: Serializing world: session/2EB8112BE9C912E6/0000000002
+[00:00:19]: Klump load on boot started.	
+[00:00:19]: Klump files loaded: 	0	
+[00:00:19]: 	Unload FE	
+[00:00:19]: 	Unload FE done	
+[00:00:21]: 	LOAD BE	
+[00:00:33]: 	LOAD BE: done	
+[00:00:33]: Begin Session: 2EB8112BE9C912E6
+[00:00:33]: saving to server_temp/server_save	
+[00:00:34]: OVERRIDE: setting	healthpenalty	to	always	
+[00:00:34]: OVERRIDE: setting	wanderingtrader_enabled	to	always	
+[00:00:34]: OVERRIDE: setting	lessdamagetaken	to	none	
+[00:00:34]: MiniMapComponent::AddAtlas( minimap/minimap_data1.xml )
+[00:00:34]: MiniMapComponent::AddAtlas( minimap/minimap_data2.xml )
+[00:00:34]: Loading 19 new character(s)	
+[00:00:35]: Total 19 character(s) loaded	
+[00:00:35]: Loading Nav Grid	
+[00:00:35]: World generated on build 739495 with save version: 5.23, using seed: 1543797446	
+[00:00:35]: OVERRIDE: setting	ghostenabled	to	always	
+[00:00:35]: OVERRIDE: setting	resettime	to	none	
+[00:00:35]: OVERRIDE: setting	basicresource_regrowth	to	always	
+[00:00:35]: OVERRIDE: setting	portalresurection	to	always	
+[00:00:35]: OVERRIDE: setting	spawnmode	to	fixed	
+[00:00:35]: OVERRIDE: setting	ghostsanitydrain	to	none	
+[00:00:38]: Reconstructing topology	
+[00:00:38]: 	...Sorting points	
+[00:00:38]: 	...Sorting edges	
+[00:00:38]: 	...Connecting nodes	
+[00:00:38]: 	...Validating connections	
+[00:00:38]: 	...Housekeeping	
+[00:00:38]: 	...Done!	
+[00:00:38]: [Special Event] Setting up crow_carnival	
+[00:00:38]: 1 uploads added to server. From server_temp
+[00:00:38]: About to start a shard with these settings:
+[00:00:38]:   ShardName: Master
+[00:00:38]:   ShardID: 1
+[00:00:38]:   ShardRole: MASTER
+[00:00:38]:   MasterHost: (null)
+[00:00:38]:   MasterBind: 127.0.0.1
+[00:00:38]:   MasterPort: 10888
+[00:00:39]: [Shard] Starting master server
+[00:00:39]: [Warning] Could not confirm port 10888 is open in the firewall. 
+[00:00:39]: [Shard] Shard server started on port: 10888
+[00:00:39]: [IPC] Signal 'DST_Master_Ready' opened  #0000000000000BC4
+[00:00:39]: [IPC] Sending signal... #0000000000000BC4
+[00:00:39]: Telling Client our new session identifier: 2EB8112BE9C912E6
+[00:00:39]: Skipping portal[1] (no available shard [Caves] connected)	
+[00:00:39]: Skipping portal[2] (no available shard [Caves] connected)	
+[00:00:39]: Skipping portal[3] (no available shard [Caves] connected)	
+[00:00:39]: Skipping portal[oceanwhirlbigportal] (no available shard [Caves] connected)	
+[00:00:39]: Skipping portal[4] (no available shard [Caves] connected)	
+[00:00:39]: Skipping portal[5] (no available shard [Caves] connected)	
+[00:00:39]: Skipping portal[6] (no available shard [Caves] connected)	
+[00:00:39]: Skipping portal[7] (no available shard [Caves] connected)	
+[00:00:39]: Skipping portal[8] (no available shard [Caves] connected)	
+[00:00:39]: Skipping portal[9] (no available shard [Caves] connected)	
+[00:00:39]: Skipping portal[10] (no available shard [Caves] connected)	
+[00:00:40]: Sim paused
+[00:00:45]: Server registered via geo DNS in ap-southeast-1
+[00:00:45]: [Shard] Secondary shard Caves(1972834723) connected: [LAN] 127.0.0.1
+[00:00:54]: [Shard] Secondary Caves(1972834723) ready!
+[00:00:54]: World 1972834723(Caves) is now connected	
+[00:00:54]: [SyncWorldSettings] Sending master world option ghostsanitydrain = none to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Sending master world option darkness = default to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Sending master world option resettime = none to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Sending master world option hunger = default to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Sending master world option healthpenalty = always to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Sending master world option temperaturedamage = default to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Sending master world option spawnmode = fixed to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Sending master world option shadowcreatures = default to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Sending master world option ghostenabled = always to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Sending master world option brightmarecreatures = default to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Sending master world option lessdamagetaken = none to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Sending master world option portalresurection = always to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Sending master world option basicresource_regrowth = always to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Sending master world option krampus = default to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Sending master world option dropeverythingondespawn = default to secondary shards.	
+[00:00:54]: Validating portal[1] <-> 1972834723[1] (disabled)	
+[00:00:54]: Validating portal[2] <-> 1972834723[2] (disabled)	
+[00:00:54]: Validating portal[3] <-> 1972834723[3] (disabled)	
+[00:00:54]: Validating portal[oceanwhirlbigportal] <-> 1972834723[oceanwhirlbigportal] (active)	
+[00:00:54]: Validating portal[4] <-> 1972834723[4] (disabled)	
+[00:00:54]: Validating portal[5] <-> 1972834723[5] (disabled)	
+[00:00:54]: Validating portal[6] <-> 1972834723[6] (disabled)	
+[00:00:54]: Validating portal[7] <-> 1972834723[7] (disabled)	
+[00:00:54]: Validating portal[8] <-> 1972834723[8] (disabled)	
+[00:00:54]: Validating portal[9] <-> 1972834723[9] (disabled)	
+[00:00:54]: Validating portal[10] <-> 1972834723[10] (disabled)	
+[00:00:54]: [SyncWorldSettings] Resyncing master world option ghostsanitydrain = none to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Resyncing master world option darkness = default to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Resyncing master world option resettime = none to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Resyncing master world option hunger = default to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Resyncing master world option healthpenalty = always to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Resyncing master world option temperaturedamage = default to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Resyncing master world option spawnmode = fixed to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Resyncing master world option shadowcreatures = default to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Resyncing master world option ghostenabled = always to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Resyncing master world option brightmarecreatures = default to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Resyncing master world option lessdamagetaken = none to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Resyncing master world option portalresurection = always to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Resyncing master world option basicresource_regrowth = always to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Resyncing master world option krampus = default to secondary shards.	
+[00:00:54]: [SyncWorldSettings] Resyncing master world option dropeverythingondespawn = default to secondary shards.	
+[00:00:59]: New incoming connection 127.0.0.1|59786 <7554244125636876285>
+[00:00:59]: Client connected from [LAN] 127.0.0.1|59786 <7554244125636876285>
+[00:00:59]: [ClientObject] Added (pre-auth) on server: guid=7554244125636876285
+[00:00:59]: ValidateGameSessionToken GUID<7554244125636876285>
+[00:00:59]: Client authenticated: (KU_PiNgXCzN) surajkunwar110907
+[00:00:59]: [Steam] Authenticated host '76561199779431425'
+[00:01:02]: There is no active event to validate against.
+[00:01:02]: [Shard] Read save location file for (KU_PiNgXCzN)
+[00:01:02]: [ClientObject] Initialized (authenticated) on server: guid=7554244125636876285 userid=KU_PiNgXCzN netid=76561199779431425 admin=1
+[00:01:30]: Resuming user: session/2EB8112BE9C912E6/A7J6ONL89JQN
+[00:01:41]: Spawn request: wendy from surajkunwar110907
+[00:01:41]: Skin request: () () () () ()
+[00:01:41]: Skill Selection request: 14
+[00:01:41]: User ID	KU_PiNgXCzN	assigned ownership to entity	116505 - wendy	
+[00:01:41]: Spawning player at: [Fixed] (-274.00, 0.00, -170.00)	
+[00:01:41]: Serializing user: session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000003
+[00:01:41]: Sim unpaused
+[00:01:44]: Server Autopaused	
+[00:01:45]: Server Unpaused	
+[00:04:22]: Server Autopaused	
+[00:04:23]: Server Unpaused	
+[00:09:43]: Available disk space for save files: 257838 MB
+[00:09:44]: Serializing user: session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000003
+[00:09:44]: Serializing world: session/2EB8112BE9C912E6/0000000003
+[00:12:40]: Server Autopaused	
+[00:12:53]: Server Unpaused	
+[00:13:32]: Server Autopaused	
+[00:13:33]: Server Unpaused	
+[00:15:23]: Server Autopaused	
+[00:15:26]: Server Unpaused	
+[00:18:00]: Available disk space for save files: 257755 MB
+[00:18:00]: Serializing user: session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000004
+[00:18:00]: Serializing world: session/2EB8112BE9C912E6/0000000004
+[00:18:56]: Server Autopaused	
+[00:18:58]: Server Unpaused	
+[00:19:35]: Server Autopaused	
+[00:19:36]: Server Unpaused	
+[00:19:37]: Server Autopaused	
+[00:19:38]: Server Unpaused	
+[00:19:44]: Server Autopaused	
+[00:19:45]: Server Unpaused	
+[00:20:31]: Server Autopaused	
+[00:20:33]: Server Unpaused	
+[00:20:38]: Server Autopaused	
+[00:20:38]: Server Unpaused	
+[00:20:39]: Server Autopaused	
+[00:20:40]: Server Unpaused	
+[00:20:41]: Server Autopaused	
+[00:20:43]: Server Unpaused	
+[00:21:13]: Server Autopaused	
+[00:21:14]: Server Unpaused	
+[00:21:37]: Server Autopaused	
+[00:21:37]: Server Unpaused	
+[00:21:56]: Server Autopaused	
+[00:21:57]: Server Unpaused	
+[00:22:22]: Server Autopaused	
+[00:22:23]: Server Unpaused	
+[00:23:39]: Server Autopaused	
+[00:23:40]: Server Unpaused	
+[00:23:45]: Server Autopaused	
+[00:23:46]: Server Unpaused	
+[00:23:50]: Server Autopaused	
+[00:23:50]: Server Unpaused	
+[00:25:06]: Server Autopaused	
+[00:25:09]: Server Unpaused	
+[00:25:13]: Server Autopaused	
+[00:25:14]: Server Unpaused	
+[00:26:09]: Server Autopaused	
+[00:26:10]: Server Unpaused	
+[00:26:10]: Server Autopaused	
+[00:26:12]: Server Unpaused	
+[00:26:12]: Server Autopaused	
+[00:26:13]: Server Unpaused	
+[00:26:21]: Server Autopaused	
+[00:26:22]: Server Unpaused	
+[00:26:24]: Available disk space for save files: 257747 MB
+[00:26:24]: Serializing user: session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000005
+[00:26:25]: Serializing world: session/2EB8112BE9C912E6/0000000005
+[00:26:32]: Server Autopaused	
+[00:26:33]: Server Unpaused	
+[00:26:49]: Server Autopaused	
+[00:26:50]: Server Unpaused	
+[00:27:42]: Server Autopaused	
+[00:27:44]: Server Unpaused	
+[00:28:05]: Server Autopaused	
+[00:28:07]: Server Unpaused	
+[00:28:09]: Server Autopaused	
+[00:28:09]: Server Unpaused	
+[00:28:22]: Server Autopaused	
+[00:28:23]: Server Unpaused	
+[00:28:43]: Server Autopaused	
+[00:28:44]: Server Unpaused	
+[00:28:46]: Server Autopaused	
+[00:28:46]: Server Unpaused	
+[00:30:07]: [200] Account Communication Success (6)
+[00:30:07]: Received (KU_PiNgXCzN) from TokenPurpose
+[00:30:12]: Server Autopaused	
+[00:30:12]: Server Unpaused	
+[00:30:14]: Server Autopaused	
+[00:30:18]: Server Unpaused	
+[00:30:27]: Server Autopaused	
+[00:30:27]: Server Unpaused	
+[00:30:51]: Server Autopaused	
+[00:30:54]: Server Unpaused	
+[00:30:56]: Server Autopaused	
+[00:30:57]: Server Unpaused	
+[00:31:20]: Server Autopaused	
+[00:31:21]: Server Unpaused	
+[00:31:31]: Server Autopaused	
+[00:31:32]: Server Unpaused	
+[00:31:46]: Server Autopaused	
+[00:31:47]: Server Unpaused	
+[00:31:48]: Server Autopaused	
+[00:31:49]: Server Unpaused	
+[00:32:14]: Server Autopaused	
+[00:32:16]: Server Unpaused	
+[00:32:33]: Server Autopaused	
+[00:32:34]: Server Unpaused	
+[00:32:45]: Server Autopaused	
+[00:32:46]: Server Unpaused	
+[00:33:17]: Server Autopaused	
+[00:33:19]: Server Unpaused	
+[00:33:21]: Server Autopaused	
+[00:33:22]: Server Unpaused	
+[00:33:37]: Server Autopaused	
+[00:33:38]: Server Unpaused	
+[00:33:43]: Server Autopaused	
+[00:33:44]: Server Unpaused	
+[00:33:49]: Server Autopaused	
+[00:33:50]: Server Unpaused	
+[00:33:54]: Server Autopaused	
+[00:33:55]: Server Unpaused	
+[00:33:57]: Server Autopaused	
+[00:33:58]: Server Unpaused	
+[00:33:59]: Server Autopaused	
+[00:34:00]: Server Unpaused	
+[00:34:24]: Server Autopaused	
+[00:34:25]: Server Unpaused	
+[00:34:46]: Server Autopaused	
+[00:34:49]: Server Unpaused	
+[00:35:04]: Available disk space for save files: 257739 MB
+[00:35:04]: Serializing user: session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000006
+[00:35:05]: Serializing world: session/2EB8112BE9C912E6/0000000006
+[00:35:10]: Server Autopaused	
+[00:35:11]: Server Unpaused	
+[00:35:13]: Server Autopaused	
+[00:35:14]: Server Unpaused	
+[00:35:45]: Server Autopaused	
+[00:35:46]: Server Unpaused	
+[00:35:50]: Server Autopaused	
+[00:35:51]: Server Unpaused	
+[00:36:23]: Server Autopaused	
+[00:36:25]: Server Unpaused	
+[00:36:51]: Server Autopaused	
+[00:36:52]: Server Unpaused	
+[00:37:26]: Server Autopaused	
+[00:37:27]: Server Unpaused	
+[00:37:28]: Server Autopaused	
+[00:37:30]: Server Unpaused	
+[00:37:47]: Server Autopaused	
+[00:37:48]: Server Unpaused	
+[00:37:58]: Server Autopaused	
+[00:37:58]: Server Unpaused	
+[00:38:04]: Server Autopaused	
+[00:38:08]: Server Unpaused	
+[00:38:37]: Server Autopaused	
+[00:38:38]: Server Unpaused	
+[00:38:43]: Server Autopaused	
+[00:38:44]: Server Unpaused	
+[00:38:49]: Server Autopaused	
+[00:38:50]: Server Unpaused	
+[00:38:52]: Server Autopaused	
+[00:38:52]: Server Unpaused	
+[00:41:00]: Server Autopaused	
+[00:42:55]: Server Unpaused	
+[00:43:11]: Server Autopaused	
+[00:43:11]: Server Unpaused	
+[00:43:28]: Server Autopaused	
+[00:43:30]: Server Unpaused	
+[00:44:13]: Server Autopaused	
+[00:44:30]: Server Unpaused	
+[00:44:36]: Server Autopaused	
+[00:44:37]: Server Unpaused	
+[00:45:37]: Available disk space for save files: 257732 MB
+[00:45:37]: Stale Component Reference: GUID 110205, scripts/entityscript.lua:254
+[00:45:37]: Serializing user: session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000007
+[00:45:37]: Serializing world: session/2EB8112BE9C912E6/0000000007
+[00:46:52]: Server Autopaused	
+[00:46:55]: Server Unpaused	
+[00:47:47]: Server Autopaused	
+[00:47:54]: Server Unpaused	
+[00:48:37]: Validating portal[3] <-> 1972834723[3] (active)	
+[00:48:51]: Server Autopaused	
+[00:48:57]: Server Unpaused	
+[00:50:50]: Server Autopaused	
+[00:50:51]: Server Unpaused	
+[00:50:59]: Server Autopaused	
+[00:51:00]: Server Unpaused	
+[00:52:09]: Server Autopaused	
+[00:52:12]: Server Unpaused	
+[00:52:13]: Server Autopaused	
+[00:52:16]: Server Unpaused	
+[00:52:18]: Server Autopaused	
+[00:52:24]: Server Unpaused	
+[00:54:06]: Available disk space for save files: 257723 MB
+[00:54:07]: Serializing user: session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000008
+[00:54:07]: Serializing world: session/2EB8112BE9C912E6/0000000008
+[01:00:00]: Server Autopaused	
+[01:00:04]: Server Unpaused	
+[01:00:07]: [200] Account Communication Success (6)
+[01:00:07]: Received (KU_PiNgXCzN) from TokenPurpose
+[01:02:10]: Available disk space for save files: 257719 MB
+[01:02:10]: Serializing user: session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000009
+[01:02:11]: Serializing world: session/2EB8112BE9C912E6/0000000009
+[01:03:50]: Server Autopaused	
+[01:04:05]: Server Unpaused	
+[01:04:32]: Server Autopaused	
+[01:04:39]: Server Unpaused	
+[01:04:42]: Server Autopaused	
+[01:04:56]: Server Unpaused	
+[01:05:02]: Server Autopaused	
+[01:05:03]: Server Unpaused	
+[01:05:20]: Server Autopaused	
+[01:05:26]: Server Unpaused	
+[01:05:33]: Server Autopaused	
+[01:05:35]: Server Unpaused	
+[01:05:53]: Server Autopaused	
+[01:05:54]: Server Unpaused	
+[01:07:14]: Server Autopaused	
+[01:07:21]: Server Unpaused	
+[01:07:29]: Server Autopaused	
+[01:07:30]: Server Unpaused	
+[01:07:53]: Server Autopaused	
+[01:07:54]: Server Unpaused	
+[01:08:04]: Server Autopaused	
+[01:08:05]: Server Unpaused	
+[01:08:58]: Server Autopaused	
+[01:09:04]: Server Unpaused	
+[01:09:49]: Server Autopaused	
+[01:09:50]: Server Unpaused	
+[01:09:59]: Server Autopaused	
+[01:10:00]: Server Unpaused	
+[01:11:13]: Available disk space for save files: 257714 MB
+[01:11:14]: Serializing user: session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000010
+[01:11:14]: Serializing world: session/2EB8112BE9C912E6/0000000010
+[01:12:34]: Server Autopaused	
+[01:12:38]: Server Unpaused	
+[01:13:10]: Server Autopaused	
+[01:13:11]: Server Unpaused	
+[01:13:17]: Server Autopaused	
+[01:13:17]: Server Unpaused	
+[01:13:30]: Server Autopaused	
+[01:13:30]: Server Unpaused	
+[01:13:34]: Server Autopaused	
+[01:13:36]: Server Unpaused	
+[01:13:38]: Server Autopaused	
+[01:13:40]: Server Unpaused	
+[01:14:33]: Server Autopaused	
+[01:14:34]: Server Unpaused	
+[01:14:54]: Server Autopaused	
+[01:14:55]: Server Unpaused	
+[01:15:02]: Server Autopaused	
+[01:15:02]: Server Unpaused	
+[01:15:47]: Server Autopaused	
+[01:15:49]: Server Unpaused	
+[01:15:53]: Server Autopaused	
+[01:15:54]: Server Unpaused	
+[01:15:55]: Server Autopaused	
+[01:15:57]: Server Unpaused	
+[01:15:58]: Server Autopaused	
+[01:15:59]: Server Unpaused	
+[01:17:00]: Server Autopaused	
+[01:17:13]: Server Unpaused	
+[01:18:51]: Server Autopaused	
+[01:19:03]: Server Unpaused	
+[01:19:07]: Server Autopaused	
+[01:19:09]: Server Unpaused	
+[01:19:12]: Could not find anim [death] in bank [ghost]
+[01:19:12]: Serializing user: session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000011
+[01:19:15]: Server Autopaused	
+[01:19:16]: Server Unpaused	
+[01:19:19]: Server Autopaused	
+[01:19:35]: Server Unpaused	
+[01:19:39]: Server Autopaused	
+[01:19:40]: Server Unpaused	
+[01:20:01]: Server Autopaused	
+[01:20:02]: Server Unpaused	
+[01:20:18]: Available disk space for save files: 257711 MB
+[01:20:18]: Serializing user: session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000011
+[01:20:19]: Serializing world: session/2EB8112BE9C912E6/0000000011
+[01:20:20]: Server Autopaused	
+[01:20:21]: Server Unpaused	
+[01:20:24]: Server Autopaused	
+[01:20:25]: Server Unpaused	
+[01:20:42]: Could not find anim [idle_loop] in bank [ghost]
+[01:20:45]: Serializing user: session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000012
+[01:21:15]: Server Autopaused	
+[01:21:21]: Server Unpaused	
+[01:21:40]: Server Autopaused	
+[01:21:41]: Server Unpaused	
+[01:22:11]: Server Autopaused	
+[01:22:12]: Server Unpaused	
+[01:22:27]: Server Autopaused	
+[01:22:28]: Server Unpaused	
+[01:23:07]: Server Autopaused	
+[01:23:10]: Server Unpaused	
+[01:23:41]: Server Autopaused	
+[01:23:42]: Server Unpaused	
+[01:23:53]: Server Autopaused	
+[01:23:54]: Server Unpaused	
+[01:24:00]: Server Autopaused	
+[01:24:01]: Server Unpaused	
+[01:24:20]: Server Autopaused	
+[01:24:21]: Server Unpaused	
+[01:24:22]: Server Autopaused	
+[01:24:57]: Server Unpaused	
+[01:25:04]: Server Autopaused	
+[01:25:15]: Server Unpaused	
+[01:26:12]: Server Autopaused	
+[01:27:01]: Server Unpaused	
+[01:29:06]: Server Autopaused	
+[01:29:07]: Server Unpaused	
+[01:29:21]: Server Autopaused	
+[01:29:30]: Server Unpaused	
+[01:29:36]: Could not find anim [death] in bank [ghost]
+[01:29:36]: Serializing user: session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000012
+[01:29:40]: Server Autopaused	
+[01:29:44]: Server Unpaused	
+[01:29:47]: Server Autopaused	
+[01:29:48]: Server Unpaused	
+[01:30:01]: Server Autopaused	
+[01:30:01]: Server Unpaused	
+[01:30:07]: [200] Account Communication Success (6)
+[01:30:07]: Received (KU_PiNgXCzN) from TokenPurpose
+[01:30:19]: Server Autopaused	
+[01:30:21]: Server Unpaused	
+[01:30:27]: Available disk space for save files: 257706 MB
+[01:30:27]: Serializing user: session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000012
+[01:30:27]: Serializing world: session/2EB8112BE9C912E6/0000000012
+[01:30:33]: Server Autopaused	
+[01:31:00]: Server Unpaused	
+[01:31:01]: Server Autopaused	
+[01:31:03]: Server Unpaused	
+[01:31:13]: Server Autopaused	
+[01:31:13]: Server Unpaused	
+[01:31:30]: Could not find anim [idle_loop] in bank [ghost]
+[01:31:33]: Serializing user: session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000013
+[01:31:53]: Could not find anim [death] in bank [ghost]
+[01:31:53]: Serializing user: session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000013
+[01:32:01]: Could not find anim [idle_loop] in bank [ghost]
+[01:32:04]: Serializing user: session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000013
+[01:32:18]: Could not find anim [death] in bank [ghost]
+[01:32:18]: Serializing user: session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000013
+[01:32:25]: Could not find anim [idle_loop] in bank [ghost]
+[01:32:28]: Serializing user: session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000013
+[01:32:48]: Server Autopaused	
+[01:33:15]: Server Unpaused	
+[01:33:26]: Server Autopaused	
+[01:33:29]: Server Unpaused	
+[01:33:42]: Server Autopaused	
+[01:33:44]: Server Unpaused	
+[01:34:04]: Server Autopaused	
+[01:34:05]: Server Unpaused	
+[01:34:23]: Server Autopaused	
+[01:34:24]: Server Unpaused	
+[01:34:25]: Server Autopaused	
+[01:34:35]: Server Unpaused	
+[01:35:55]: Server Autopaused	
+[01:35:57]: Server Unpaused	
+[01:36:01]: Server Autopaused	
+[01:36:02]: Server Unpaused	
+[01:36:33]: Server Autopaused	
+[01:36:35]: Server Unpaused	
+[01:36:41]: Server Autopaused	
+[01:36:42]: Server Unpaused	
+[01:36:44]: Server Autopaused	
+[01:36:45]: Server Unpaused	
+[01:36:46]: Server Autopaused	
+[01:36:48]: Server Unpaused	
+[01:37:53]: Server Autopaused	
+[01:37:54]: Server Unpaused	
+[01:39:54]: Available disk space for save files: 257703 MB
+[01:39:54]: Serializing user: session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000013
+[01:39:55]: Serializing world: session/2EB8112BE9C912E6/0000000013
+[01:41:25]: Could not find anim [death] in bank [ghost]
+[01:41:25]: Serializing user: session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000014
+[01:41:29]: Server Autopaused	
+[01:42:04]: Server Unpaused	
+[01:42:06]: Server Autopaused	
+[01:42:06]: Server Unpaused	
+[01:42:17]: Server Autopaused	
+[01:42:18]: Server Unpaused	
+[01:42:28]: Server Autopaused	
+[01:42:29]: Server Unpaused	
+[01:42:31]: Server Autopaused	
+[01:42:37]: Server Unpaused	
+[01:42:47]: Server Autopaused	
+[01:42:48]: Server Unpaused	
+[01:42:48]: Server Autopaused	
+[01:42:50]: Server Unpaused	
+[01:42:51]: Server Autopaused	
+[01:42:53]: Server Unpaused	
+[01:42:53]: Server Autopaused	
+[01:42:54]: Server Unpaused	
+[01:42:55]: Server Autopaused	
+[01:43:02]: Server Unpaused	
+[01:43:19]: Server Autopaused	
+[01:43:20]: Server Unpaused	
+[01:43:31]: Server Autopaused	
+[01:43:32]: Server Unpaused	
+[01:43:39]: Server Autopaused	
+[01:43:40]: Server Unpaused	
+[01:43:51]: Could not find anim [idle_loop] in bank [ghost]
+[01:43:54]: Serializing user: session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000014
+[01:44:18]: Server Autopaused	
+[01:44:30]: Server Unpaused	
+[01:44:50]: Server Autopaused	
+[01:44:54]: Server Unpaused	
+[01:45:24]: Server Autopaused	
+[01:45:29]: Server Unpaused	
+[01:45:35]: Server Autopaused	
+[01:45:37]: Server Unpaused	
+[01:45:49]: Server Autopaused	
+[01:45:52]: Server Unpaused	
+[01:45:53]: Server Autopaused	
+[01:45:57]: Server Unpaused	
+[01:46:01]: Server Autopaused	
+[01:46:14]: Server Unpaused	
+[01:46:28]: Server Autopaused	
+[01:47:26]: Server Unpaused	
+[01:49:36]: Server Autopaused	
+[01:49:39]: Server Unpaused	
+[01:49:52]: Server Autopaused	
+[01:49:53]: Server Unpaused	
+[01:50:03]: Server Autopaused	
+[01:50:04]: Server Unpaused	
+[01:50:36]: Available disk space for save files: 257613 MB
+[01:50:37]: Serializing user: session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000014
+[01:50:37]: Serializing world: session/2EB8112BE9C912E6/0000000014
+[01:51:48]: Server Autopaused	
+[01:51:50]: Server Unpaused	
+[01:52:00]: Server Autopaused	
+[01:52:01]: Server Unpaused	
+[01:52:07]: Server Autopaused	
+[01:52:08]: Server Unpaused	
+[01:52:18]: Server Autopaused	
+[01:52:18]: Server Unpaused	
+[01:52:58]: Server Autopaused	
+[01:53:11]: Server Unpaused	
+[01:53:12]: Server Autopaused	
+[01:53:16]: Server Unpaused	
+[01:54:46]: Server Autopaused	
+[01:54:50]: Server Unpaused	
+[01:55:13]: Server Autopaused	
+[01:55:17]: Server Unpaused	
+[01:57:04]: Server Autopaused	
+[01:57:07]: Server Unpaused	
+[01:57:22]: Could not find anim [death] in bank [ghost]
+[01:57:22]: Serializing user: session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000015
+[01:57:45]: Server Autopaused	
+[01:57:48]: Server Unpaused	
+[01:57:49]: [Steam] SendUserDisconnect for '76561199779431425'
+[01:57:49]: [Shard] (KU_PiNgXCzN) disconnected from Master(1)
+[01:57:49]: [IPC] Received shutdown signal.
+[01:57:49]: Available disk space for save files: 257698 MB
+[01:57:49]: Serializing user: session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000015
+[01:57:49]: Serializing world: session/2EB8112BE9C912E6/0000000015
+[01:57:49]: Truncating to snapshot #15...
+[01:57:49]:  - session/2EB8112BE9C912E6/0000000002
+[01:57:49]:  - session/2EB8112BE9C912E6/0000000003
+[01:57:49]:  - session/2EB8112BE9C912E6/0000000004
+[01:57:49]:  - session/2EB8112BE9C912E6/0000000005
+[01:57:49]:  - session/2EB8112BE9C912E6/0000000006
+[01:57:49]:  - session/2EB8112BE9C912E6/0000000007
+[01:57:49]:  - session/2EB8112BE9C912E6/0000000008
+[01:57:49]:  - session/2EB8112BE9C912E6/0000000009
+[01:57:49]:  - session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000009
+[01:57:49]:  - session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000008
+[01:57:49]:  - session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000007
+[01:57:49]:  - session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000006
+[01:57:49]:  - session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000005
+[01:57:49]:  - session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000004
+[01:57:49]:  - session/2EB8112BE9C912E6/A7J6ONL89JQN/0000000003
+[01:57:49]:    15 file(s) removed
+[01:57:49]: Removing server from lobby
+[01:57:49]: [Shard] Stopping shard mode
+[01:57:49]: [Steam] SendUserDisconnect for ''
+[01:57:50]: Collecting garbage...
+[01:57:50]: lua_gc took 0.38 seconds
+[01:57:50]: ~ShardLuaProxy()
+[01:57:50]: ~cEventLeaderboardProxy()
+[01:57:50]: ~ItemServerLuaProxy()
+[01:57:50]: ~InventoryLuaProxy()
+[01:57:50]: ~NetworkLuaProxy()
+[01:57:50]: ~SimLuaProxy()
+[01:57:50]: Cancelling LuaQueryCallback handle [71]
+[01:57:50]: lua_close took 0.50 seconds
+[01:57:51]: CurlRequestManager::ClientThread::Main() complete
+[01:57:51]: HttpClient2 discarded 0 callbacks.
+[01:57:51]: Shutting down

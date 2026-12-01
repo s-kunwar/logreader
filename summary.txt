@@ -1,0 +1,5 @@
+Total lines: 14
+Levels: {MALFORMED=2, ERROR=5, INFO=5, WARN=2}
+Top errors:
+  3x - Database connection pool exhausted
+  2x - Payment gateway timeout after 5000ms

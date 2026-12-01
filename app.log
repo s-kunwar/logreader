@@ -1,0 +1,15 @@
+2026-12-01T07:00:01Z INFO Application startup initialized
+2026-12-01T07:00:03Z INFO Connected to cache node redis-01
+2026-12-01T07:00:05Z   warn   Response time exceeded 350ms on /api/search
+2026-12-01T07:00:07Z ERROR Database connection pool exhausted
+
+2026-12-01T07:00:09Z INFO Scheduled cleanup job finished
+2026-12-01T07:00:11Z ERROR Database connection pool exhausted
+2026-12-01T07:00:13Z ERROR Payment gateway timeout after 5000ms
+CORRUPTED_LINE_WITHOUT_LEVEL
+2026-12-01T07:00:15Z WARN Disk usage at 82 percent on /var
+2026-12-01T07:00:17Z ERROR Database connection pool exhausted
+2026-12-01T07:00:19Z INFO User session refreshed for id=1042
+2026-12-01T07:00:21Z ERROR Payment gateway timeout after 5000ms
+ONLY_TWO_TOKENS
+2026-12-01T07:00:23Z INFO Healthcheck passed
